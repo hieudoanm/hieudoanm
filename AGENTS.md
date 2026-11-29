@@ -9,9 +9,8 @@ Conventions and commands for working in this repository.
 - `assets/` — static assets; `branding/` holds README images/SVGs and `svg-to-png.sh`
 - `scripts/shell/` — standalone Bash utilities (self-contained, executable)
 - `crates/` — Cargo workspace: `snap` (Firefox screenshots) and `harness`
-  (MCP client + LLM agent loop; also ships `hieudoanm-tools` and
-  `harness-omni`, the omni CLI toolbox modules migrated from
-  `omni/packages/cli` under `src/omni/`)
+  (MCP client + LLM agent loop; `hieudoanm-tools` also serves the toolbox
+  commands under `src/tools/`)
 - `notes/` — design rules and other notes (`ai-unslop-design.md` applies to `page/`)
 
 ## Commands

@@ -65,22 +65,15 @@ Tools: `fs_read`, `fs_write`, `fs_list`, `run_command` (shell via `sh -c`,
 capped at 2 MiB. Every call still goes through the normal permission
 prompt — approve once with `a` to persist the grant.
 
-### Omni toolbox server
-
-The `harness-omni` binary embeds the omni CLI toolbox modules migrated from
-`omni/packages/cli` (`src/omni/`): `search`, `file`, `data`, `docsify`, `gh`,
-`crypto`, `pdf`, `image`, `video`, `web`, `semver`, `doi`, `english`, plus
-`version` — 139 MCP tools discovered from the same clap tree omni used.
-
-```json
-{
-  "mcpServers": {
-    "omni": { "command": "harness-omni", "args": ["mcp", "serve"] }
-  }
-}
-```
-
-It can also be run directly as a CLI (`harness-omni <module> <cmd> ...`).
+It also embeds a toolbox of CLI commands (`src/tools/`): `search`, `file`,
+`data`, `docsify`, `gh`, `crypto`, `pdf`, `image`, `video`, `web`, `semver`,
+`doi`, `english`, `better`, `history`, plus `version` — 152 additional
+tools (156 total), named with underscores (`search_text`, `crypto_uuid`, …)
+since MCP/LLM tool names can't contain dots. Calls re-invoke the same
+binary in a hidden `__tool` mode (the commands print to stdout, so they
+must run in a subprocess to keep the JSON-RPC stream clean); invocations
+are recorded to `~/.hieudoanm/history.jsonl` (`source` is `cli` for
+direct use, `mcp` for tool calls).
 
 ### Profiles
 

@@ -25,7 +25,7 @@ ratatui = "=0.30.2"
 crossterm = "=0.29.0"
 rustyline = "=19.0.0"
 
-# omni toolbox modules (src/omni)
+# toolbox command modules (src/tools)
 base64 = "=0.23.1"
 chrono = { version = "=0.4.45", features = ["clock"] }
 dirs = "=7.0.0"
