@@ -65,6 +65,23 @@ Tools: `fs_read`, `fs_write`, `fs_list`, `run_command` (shell via `sh -c`,
 capped at 2 MiB. Every call still goes through the normal permission
 prompt — approve once with `a` to persist the grant.
 
+### Omni toolbox server
+
+The `harness-omni` binary embeds the omni CLI toolbox modules migrated from
+`omni/packages/cli` (`src/omni/`): `search`, `file`, `data`, `docsify`, `gh`,
+`crypto`, `pdf`, `image`, `video`, `web`, `semver`, `doi`, `english`, plus
+`version` — 139 MCP tools discovered from the same clap tree omni used.
+
+```json
+{
+  "mcpServers": {
+    "omni": { "command": "harness-omni", "args": ["mcp", "serve"] }
+  }
+}
+```
+
+It can also be run directly as a CLI (`harness-omni <module> <cmd> ...`).
+
 ### Profiles
 
 Optional `./harness.json` or `~/.config/harness/config.json`:
