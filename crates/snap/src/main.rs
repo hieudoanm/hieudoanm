@@ -89,6 +89,7 @@ const APPS: &[&str] = &[
     "browsers",
     "chess",
     "chess.com",
+    "colors",
     "design.system.design",
     "fdr",
     "fr55",

@@ -24,21 +24,23 @@ Buy me a Coffee on [Ko-fi][kofi].
 2. 🔥 [Backers][backers] · [Repository][backers.repo] — Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite
 3. 🕸️ [Browsers][browsers] · [Repository][browsers.repo] — A Servo-powered browser runtime as a library, CLI, and HTTP server — headless screenshots, scraping, and MCP tools from one Rust binary
 4. ♟️ [Chess][chess] · [Repository][chess.repo] — A UCI-compatible chess engine in Rust — alpha-beta search, incremental NNUE evaluation, and an MCP server for AI agents
-5. 🌐 [Linguae][linguae] · [Repository][linguae.repo] — Detect the language of text with a local character-level model — no cloud, no pretrained weights, no network calls
-6. 🪐 [Mars][mars] · [Repository][mars.repo] — Interactive computing platform in Rust — executable notebooks, six language runtimes, and an ML studio that trains ONNX models
-7. 🏷️ [Markers][markers] · [Repository][markers.repo] — Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust
-8. 🐒 [Monkey][monkey] · [Repository][monkey.repo] — The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration
-9. 🧠 [Neuroimager][neuro.imagers] · [Repository][neuro.imagers.repo] — Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates
-10. 🎴 [OpenDeck][open.deck] · [Repository][open.deck.repo] — Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions
-11. 📄 [Resume][resume.app] · [Repository][resume.repo] — Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages
-12. 🔍 [Tracers][tracers] · [Repository][tracers.repo] — A high-performance, multi-language code intelligence and graph analysis tool
-13. 🎙️ [Transcribers][transcribers] · [Repository][transcribers.repo] — Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp
-14. 🖼️ [Vectors][vectors] · [Repository][vectors.repo] — Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline
+5. 🎨 [Colors][colors] · [Repository][colors.repo] — Colour toolkit in Rust — convert any notation, generate palettes and schemes, check contrast — CLI plus 17 WASM-powered tools in the browser
+6. 🌐 [Linguae][linguae] · [Repository][linguae.repo] — Detect the language of text with a local character-level model — no cloud, no pretrained weights, no network calls
+7. 🪐 [Mars][mars] · [Repository][mars.repo] — Interactive computing platform in Rust — executable notebooks, six language runtimes, and an ML studio that trains ONNX models
+8. 🏷️ [Markers][markers] · [Repository][markers.repo] — Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust
+9. 🐒 [Monkey][monkey] · [Repository][monkey.repo] — The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration
+10. 🧠 [Neuroimager][neuro.imagers] · [Repository][neuro.imagers.repo] — Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates
+11. 🎴 [OpenDeck][open.deck] · [Repository][open.deck.repo] — Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions
+12. 📄 [Resume][resume.app] · [Repository][resume.repo] — Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages
+13. 🔍 [Tracers][tracers] · [Repository][tracers.repo] — A high-performance, multi-language code intelligence and graph analysis tool
+14. 🎙️ [Transcribers][transcribers] · [Repository][transcribers.repo] — Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp
+15. 🖼️ [Vectors][vectors] · [Repository][vectors.repo] — Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline
 
 [api]: https://hieudoanm.github.io/api/
 [backers]: https://hieudoanm.github.io/backers/
 [browsers]: https://hieudoanm.github.io/browsers/
 [chess]: https://hieudoanm.github.io/chess/
+[colors]: https://hieudoanm.github.io/colors/
 [linguae]: https://hieudoanm.github.io/linguae/
 [mars]: https://hieudoanm.github.io/mars/
 [monkey]: https://hieudoanm.github.io/monkey/
@@ -54,6 +56,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 [backers.repo]: https://github.com/hieudoanm/backers
 [browsers.repo]: https://github.com/hieudoanm/browsers
 [chess.repo]: https://github.com/hieudoanm/chess
+[colors.repo]: https://github.com/hieudoanm/colors
 [linguae.repo]: https://github.com/hieudoanm/linguae
 [mars.repo]: https://github.com/hieudoanm/mars
 [monkey.repo]: https://github.com/hieudoanm/monkey

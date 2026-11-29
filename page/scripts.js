@@ -37,6 +37,14 @@
       repo: 'https://github.com/hieudoanm/chess',
     },
     {
+      slug: 'colors',
+      title: 'Colors',
+      imgAlt: 'Colors screenshot',
+      desc: 'Colour toolkit in Rust — convert any notation, generate palettes and schemes, check contrast.',
+      url: 'https://hieudoanm.github.io/colors/',
+      repo: 'https://github.com/hieudoanm/colors',
+    },
+    {
       slug: 'fdr',
       title: 'Food & Drink',
       imgAlt: 'Food & Drink screenshot',
