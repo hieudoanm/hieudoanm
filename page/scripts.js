@@ -160,6 +160,14 @@
       url: 'https://hieudoanm.github.io/fr55/',
       repo: 'https://github.com/hieudoanm/fr55',
     },
+    {
+      slug: 'chess.com',
+      title: 'Chess.com',
+      imgAlt: 'Chess.com screenshot',
+      desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
+      url: 'https://hieudoanm.github.io/chess.com/',
+      repo: 'https://github.com/hieudoanm/chess.com',
+    },
   ];
 
   var CONTRIB = {
