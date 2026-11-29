@@ -1,6 +1,7 @@
 use clap::{CommandFactory, FromArgMatches, Parser, Subcommand};
 
 use crate::tools::better;
+use crate::tools::chess;
 use crate::tools::crypto;
 use crate::tools::data;
 use crate::tools::docsify;
@@ -43,6 +44,8 @@ pub enum Command {
     Doi(doi::DoiArgs),
     /// Better replacements for common Unix commands
     Better(better::BetterArgs),
+    /// Chess tools: Elo, Chess960, FEN/PGN, Lichess and Chess.com
+    Chess(chess::ChessArgs),
     /// Format, convert, split, archive, and process data files
     Data(data::DataArgs),
     /// Codebase documentation and analysis tools
@@ -74,6 +77,7 @@ pub fn dispatch(matches: &clap::ArgMatches) -> anyhow::Result<()> {
         Command::Version(args) => version::run(&args),
         Command::Doi(args) => doi::run(&args),
         Command::Better(args) => better::run(&args),
+        Command::Chess(args) => chess::run(&args),
         Command::Data(args) => data::run(&args),
         Command::Docsify(args) => docsify::run(&args),
         Command::Search(args) => search::run(&args),

@@ -104,7 +104,14 @@ fn hints_for(name: &str) -> (bool, bool, bool, bool) {
 
 /// True when the command reaches an external network service.
 fn open_world(name: &str) -> bool {
-    const PREFIXES: &[&str] = &["english.", "doi.", "search.web", "web."];
+    const PREFIXES: &[&str] = &[
+        "english.",
+        "doi.",
+        "search.web",
+        "web.",
+        "chess.com.",
+        "chess.lichess.",
+    ];
     PREFIXES.iter().any(|p| name.starts_with(p))
 }
 
@@ -113,7 +120,13 @@ fn open_world(name: &str) -> bool {
 fn is_non_idempotent(name: &str) -> bool {
     matches!(
         name,
-        "crypto.uuid" | "crypto.keygen" | "crypto.passwd" | "crypto.totp"
+        "crypto.uuid"
+            | "crypto.keygen"
+            | "crypto.passwd"
+            | "crypto.totp"
+            | "chess.play"
+            | "chess.setup"
+            | "chess.chess960.random"
     )
 }
 

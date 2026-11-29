@@ -67,8 +67,8 @@ prompt — approve once with `a` to persist the grant.
 
 It also embeds a toolbox of CLI commands (`src/tools/`): `search`, `file`,
 `data`, `docsify`, `gh`, `crypto`, `pdf`, `image`, `video`, `web`, `semver`,
-`doi`, `english`, `better`, `history`, plus `version` — 152 additional
-tools (156 total), named with underscores (`search_text`, `crypto_uuid`, …)
+`doi`, `english`, `better`, `history`, `chess`, plus `version` — 233
+additional tools (237 total), named with underscores (`search_text`, `crypto_uuid`, …)
 since MCP/LLM tool names can't contain dots. Calls re-invoke the same
 binary in a hidden `__tool` mode (the commands print to stdout, so they
 must run in a subprocess to keep the JSON-RPC stream clean); invocations

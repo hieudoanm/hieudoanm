@@ -1,5 +1,6 @@
 pub mod better;
 pub mod browser;
+pub mod chess;
 pub mod cli;
 pub mod crypto;
 pub mod data;
