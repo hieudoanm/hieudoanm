@@ -129,12 +129,12 @@
 
   var SHOWCASE = [
     {
-      slug: 'soccers',
-      title: 'Soccers',
-      imgAlt: 'Soccers screenshot',
-      desc: 'Historical football data platform — 300k matches and event-level stats in SQLite via Prisma 8.',
-      url: 'https://hieudoanm.github.io/soccers/',
-      repo: 'https://github.com/hieudoanm/soccers',
+      slug: 'chess.com',
+      title: 'Chess.com',
+      imgAlt: 'Chess.com screenshot',
+      desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
+      url: 'https://hieudoanm.github.io/chess.com/',
+      repo: 'https://github.com/hieudoanm/chess.com',
     },
     {
       slug: 'design.system.design',
@@ -145,14 +145,6 @@
       repo: 'https://github.com/hieudoanm/design.system.design',
     },
     {
-      slug: 'neo.bank',
-      title: 'NEO Bank',
-      imgAlt: 'NEO Bank screenshot',
-      desc: 'Full-stack banking demo: Go microservices, Cassandra, Kafka, React.',
-      url: 'https://hieudoanm.github.io/neo.bank/',
-      repo: 'https://github.com/hieudoanm/neo.bank',
-    },
-    {
       slug: 'fr55',
       title: 'Forerunner 55',
       imgAlt: 'Forerunner 55 screenshot',
@@ -161,12 +153,20 @@
       repo: 'https://github.com/hieudoanm/fr55',
     },
     {
-      slug: 'chess.com',
-      title: 'Chess.com',
-      imgAlt: 'Chess.com screenshot',
-      desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
-      url: 'https://hieudoanm.github.io/chess.com/',
-      repo: 'https://github.com/hieudoanm/chess.com',
+      slug: 'neo.bank',
+      title: 'NEO Bank',
+      imgAlt: 'NEO Bank screenshot',
+      desc: 'Full-stack banking demo: Go microservices, Cassandra, Kafka, React.',
+      url: 'https://hieudoanm.github.io/neo.bank/',
+      repo: 'https://github.com/hieudoanm/neo.bank',
+    },
+    {
+      slug: 'soccers',
+      title: 'Soccers',
+      imgAlt: 'Soccers screenshot',
+      desc: 'Historical football data platform — 300k matches and event-level stats in SQLite via Prisma 8.',
+      url: 'https://hieudoanm.github.io/soccers/',
+      repo: 'https://github.com/hieudoanm/soccers',
     },
   ];
 
@@ -339,7 +339,8 @@
   var countEl = document.getElementById('app-count');
   if (countEl) countEl.textContent = '(' + APPS.length + ')';
   var showcaseCountEl = document.getElementById('showcase-count');
-  if (showcaseCountEl) showcaseCountEl.textContent = '(' + SHOWCASE.length + ')';
+  if (showcaseCountEl)
+    showcaseCountEl.textContent = '(' + SHOWCASE.length + ')';
 
   var searchInput = document.getElementById('app-search');
 
@@ -429,8 +430,11 @@
       try {
         localStorage.setItem('theme', next);
       } catch (e) {}
-      var meta = document.querySelector('meta[name="theme-color"]:not([media])');
-      if (meta) meta.setAttribute('content', next === 'dark' ? '#0f1115' : '#0d9488');
+      var meta = document.querySelector(
+        'meta[name="theme-color"]:not([media])'
+      );
+      if (meta)
+        meta.setAttribute('content', next === 'dark' ? '#0f1115' : '#0d9488');
     });
   }
 

@@ -67,26 +67,26 @@ Buy me a Coffee on [Ko-fi][kofi].
 
 ## Showcase
 
-1. ⚽ [Soccers][soccers] · [Repository][soccers.repo] — Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts
+1. ♟️ [Chess.com][chess.com] · [Repository][chess.com.repo] — Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess
 2. 🎨 [Design (System) Design][design.system.design] · [Repository][design.system.design.repo] — A design system monorepo for building consistent, accessible UI components and documentation
 3. 🍜 [Food & Drink][fdr] · [Repository][fdr.repo] — A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldon's weekly schedule
 4. ⌚ [Forerunner 55][fr55] · [Repository][fr55.repo] — Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP)
 5. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
-6. ♟️ [Chess.com][chess.com] · [Repository][chess.com.repo] — Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess
+6. ⚽ [Soccers][soccers] · [Repository][soccers.repo] — Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts
 
-[soccers]: https://hieudoanm.github.io/soccers/
-[soccers.repo]: https://github.com/hieudoanm/soccers
+[chess.com]: https://hieudoanm.github.io/chess.com/
 [design.system.design]: https://hieudoanm.github.io/design.system.design/
 [fdr]: https://hieudoanm.github.io/fdr/
 [fr55]: https://hieudoanm.github.io/fr55/
 [neo.bank]: https://hieudoanm.github.io/neo.bank/
-[chess.com]: https://hieudoanm.github.io/chess.com/
+[soccers]: https://hieudoanm.github.io/soccers/
 
-[design.system.design.repo]: https://github.com/hieudoanm/design.system.design/
 [chess.com.repo]: https://github.com/hieudoanm/chess.com
+[design.system.design.repo]: https://github.com/hieudoanm/design.system.design/
 [fdr.repo]: https://github.com/hieudoanm/fdr/
 [fr55.repo]: https://github.com/hieudoanm/fr55/
 [neo.bank.repo]: https://github.com/hieudoanm/neo.bank/
+[soccers.repo]: https://github.com/hieudoanm/soccers
 
 ## Open Contribution
 
