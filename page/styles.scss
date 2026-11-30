@@ -275,9 +275,11 @@ h2 {
   &:has(#view-gallery:checked) label[for='view-gallery'],
   &:has(#mini-view-gallery:checked) label[for='mini-view-gallery'],
   &:has(#showcase-view-gallery:checked) label[for='showcase-view-gallery'],
+  &:has(#ds-view-gallery:checked) label[for='ds-view-gallery'],
   &:has(#view-list:checked) label[for='view-list'],
   &:has(#mini-view-list:checked) label[for='mini-view-list'],
-  &:has(#showcase-view-list:checked) label[for='showcase-view-list'] {
+  &:has(#showcase-view-list:checked) label[for='showcase-view-list'],
+  &:has(#ds-view-list:checked) label[for='ds-view-list'] {
     background: var(--accent);
     color: #ffffff;
   }
@@ -285,9 +287,11 @@ h2 {
   #view-gallery:focus-visible ~ label[for='view-gallery'],
   #mini-view-gallery:focus-visible ~ label[for='mini-view-gallery'],
   #showcase-view-gallery:focus-visible ~ label[for='showcase-view-gallery'],
+  #ds-view-gallery:focus-visible ~ label[for='ds-view-gallery'],
   #view-list:focus-visible ~ label[for='view-list'],
   #mini-view-list:focus-visible ~ label[for='mini-view-list'],
-  #showcase-view-list:focus-visible ~ label[for='showcase-view-list'] {
+  #showcase-view-list:focus-visible ~ label[for='showcase-view-list'],
+  #ds-view-list:focus-visible ~ label[for='ds-view-list'] {
     outline: 2px solid var(--accent);
     outline-offset: -2px;
   }
@@ -295,7 +299,8 @@ h2 {
 
 /* List view (accordion) — one app per row, full width. */
 section:has(#view-list:checked),
-section:has(#showcase-view-list:checked) {
+section:has(#showcase-view-list:checked),
+section:has(#ds-view-list:checked) {
   .grid {
     display: grid;
     grid-template-columns: 1fr;

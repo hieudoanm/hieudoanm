@@ -53,22 +53,6 @@
       repo: 'https://github.com/hieudoanm/fdr',
     },
     {
-      slug: 'linguae',
-      title: 'Linguae',
-      imgAlt: 'Linguae screenshot',
-      desc: 'Detect the language of text with a local character-level model.',
-      url: 'https://hieudoanm.github.io/linguae/',
-      repo: 'https://github.com/hieudoanm/linguae',
-    },
-    {
-      slug: 'mars',
-      title: 'Mars',
-      imgAlt: 'Mars screenshot',
-      desc: 'Interactive computing platform in Rust — notebooks, six language runtimes, and a machine-learning studio.',
-      url: 'https://hieudoanm.github.io/mars/',
-      repo: 'https://github.com/hieudoanm/mars',
-    },
-    {
       slug: 'markers',
       title: 'Markers',
       imgAlt: 'Markers screenshot',
@@ -83,14 +67,6 @@
       desc: 'Rust-powered toolchain for Garmin Connect IQ and Monkey C — formatter, linter, parser, CLI, and editor extensions.',
       url: 'https://hieudoanm.github.io/monkey/',
       repo: 'https://github.com/hieudoanm/monkey',
-    },
-    {
-      slug: 'neuro.imagers',
-      title: 'Neuroimager',
-      imgAlt: 'Neuroimager screenshot',
-      desc: 'Local-first desktop workspace for EEG, MEG, and MRI research data.',
-      url: 'https://hieudoanm.github.io/neuro.imagers/',
-      repo: 'https://github.com/hieudoanm/neuro.imagers',
     },
     {
       slug: 'open.deck',
@@ -137,14 +113,6 @@
 
   var SHOWCASE = [
     {
-      slug: 'chess.com',
-      title: 'Chess.com',
-      imgAlt: 'Chess.com screenshot',
-      desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
-      url: 'https://hieudoanm.github.io/chess.com/',
-      repo: 'https://github.com/hieudoanm/chess.com',
-    },
-    {
       slug: 'design.system.design',
       title: 'Design (System) Design',
       imgAlt: 'Design System Design screenshot',
@@ -168,6 +136,17 @@
       url: 'https://hieudoanm.github.io/neo.bank/',
       repo: 'https://github.com/hieudoanm/neo.bank',
     },
+  ];
+
+  var DS = [
+    {
+      slug: 'mars',
+      title: 'Mars',
+      imgAlt: 'Mars screenshot',
+      desc: 'Interactive computing platform in Rust — notebooks, six language runtimes, and a machine-learning studio.',
+      url: 'https://hieudoanm.github.io/mars/',
+      repo: 'https://github.com/hieudoanm/mars',
+    },
     {
       slug: 'soccers',
       title: 'Soccers',
@@ -175,6 +154,30 @@
       desc: 'Historical football data platform — 300k matches and event-level stats in SQLite via Prisma 8.',
       url: 'https://hieudoanm.github.io/soccers/',
       repo: 'https://github.com/hieudoanm/soccers',
+    },
+    {
+      slug: 'neuro.imagers',
+      title: 'Neuroimager',
+      imgAlt: 'Neuroimager screenshot',
+      desc: 'Local-first desktop workspace for EEG, MEG, and MRI research data.',
+      url: 'https://hieudoanm.github.io/neuro.imagers/',
+      repo: 'https://github.com/hieudoanm/neuro.imagers',
+    },
+    {
+      slug: 'linguae',
+      title: 'Linguae',
+      imgAlt: 'Linguae screenshot',
+      desc: 'Detect the language of text with a local character-level model.',
+      url: 'https://hieudoanm.github.io/linguae/',
+      repo: 'https://github.com/hieudoanm/linguae',
+    },
+    {
+      slug: 'chess.com',
+      title: 'Chess.com',
+      imgAlt: 'Chess.com screenshot',
+      desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
+      url: 'https://hieudoanm.github.io/chess.com/',
+      repo: 'https://github.com/hieudoanm/chess.com',
     },
   ];
 
@@ -349,6 +352,8 @@
   var showcaseCountEl = document.getElementById('showcase-count');
   if (showcaseCountEl)
     showcaseCountEl.textContent = '(' + SHOWCASE.length + ')';
+  var dsCountEl = document.getElementById('ds-count');
+  if (dsCountEl) dsCountEl.textContent = '(' + DS.length + ')';
 
   var searchInput = document.getElementById('app-search');
 
@@ -403,6 +408,7 @@
     var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
     renderDataset('app-list', APPS, 'apps', q);
     renderDataset('showcase-list', SHOWCASE, 'showcase', q);
+    renderDataset('ds-list', DS, 'ds', q);
 
     // Open Contribution: single card, hide the whole section on no match.
     var contribSection = sectionOf('contrib-list');

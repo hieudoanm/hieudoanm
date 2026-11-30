@@ -18,23 +18,28 @@ Buy me a Coffee on [Ko-fi][kofi].
 [twitter]: https://x.com/hieudoanm
 [kofi]: https://ko-fi.com/hieudoan
 
-## Build with Rust
+## Data science
+
+1. 🪐 [Mars][mars] · [Repository][mars.repo] — Interactive computing platform in Rust — executable notebooks, six language runtimes, and an ML studio that trains ONNX models
+2. ⚽ [Soccers][soccers] · [Repository][soccers.repo] — Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts
+3. 🧠 [Neuroimager][neuro.imagers] · [Repository][neuro.imagers.repo] — Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates
+4. 🌐 [Linguae][linguae] · [Repository][linguae.repo] — Detect the language of text with a local character-level model — no cloud, no pretrained weights, no network calls
+5. ♟️ [Chess.com][chess.com] · [Repository][chess.com.repo] — Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess
+
+## Software Development
 
 1. 📮 [API][api] · [Repository][api.repo] — Convert OpenAPI 3.x specs into ready-to-import collections for Postman, Bruno, Insomnia, and 7 more clients — one Rust CLI, MCP server, and in-browser WASM
 2. 🔥 [Backers][backers] · [Repository][backers.repo] — Back-end as a Service: auth, database, files, realtime, webhooks, cron, secrets and MCP in one Rust binary on SQLite
 3. 🕸️ [Browsers][browsers] · [Repository][browsers.repo] — A Servo-powered browser runtime as a library, CLI, and HTTP server — headless screenshots, scraping, and MCP tools from one Rust binary
 4. ♟️ [Chess][chess] · [Repository][chess.repo] — A UCI-compatible chess engine in Rust — alpha-beta search, incremental NNUE evaluation, and an MCP server for AI agents
 5. 🎨 [Colors][colors] · [Repository][colors.repo] — Colour toolkit in Rust — convert any notation, generate palettes and schemes, check contrast — CLI plus 17 WASM-powered tools in the browser
-6. 🌐 [Linguae][linguae] · [Repository][linguae.repo] — Detect the language of text with a local character-level model — no cloud, no pretrained weights, no network calls
-7. 🪐 [Mars][mars] · [Repository][mars.repo] — Interactive computing platform in Rust — executable notebooks, six language runtimes, and an ML studio that trains ONNX models
-8. 🏷️ [Markers][markers] · [Repository][markers.repo] — Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust
-9. 🐒 [Monkey][monkey] · [Repository][monkey.repo] — The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration
-10. 🧠 [Neuroimager][neuro.imagers] · [Repository][neuro.imagers.repo] — Local-first desktop workspace for EEG, MEG, and MRI research data — Tauri + React frontend over Rust crates
-11. 🎴 [OpenDeck][open.deck] · [Repository][open.deck.repo] — Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions
-12. 📄 [Resume][resume.app] · [Repository][resume.repo] — Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages
-13. 🔍 [Tracers][tracers] · [Repository][tracers.repo] — A high-performance, multi-language code intelligence and graph analysis tool
-14. 🎙️ [Transcribers][transcribers] · [Repository][transcribers.repo] — Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp
-15. 🖼️ [Vectors][vectors] · [Repository][vectors.repo] — Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline
+6. 🏷️ [Markers][markers] · [Repository][markers.repo] — Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust
+7. 🐒 [Monkey][monkey] · [Repository][monkey.repo] — The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration
+8. 🎴 [OpenDeck][open.deck] · [Repository][open.deck.repo] — Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions
+9. 📄 [Resume][resume.app] · [Repository][resume.repo] — Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages
+10. 🔍 [Tracers][tracers] · [Repository][tracers.repo] — A high-performance, multi-language code intelligence and graph analysis tool
+11. 🎙️ [Transcribers][transcribers] · [Repository][transcribers.repo] — Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp
+12. 🖼️ [Vectors][vectors] · [Repository][vectors.repo] — Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline
 
 [api]: https://hieudoanm.github.io/api/
 [backers]: https://hieudoanm.github.io/backers/
@@ -70,12 +75,10 @@ Buy me a Coffee on [Ko-fi][kofi].
 
 ## Showcase
 
-1. ♟️ [Chess.com][chess.com] · [Repository][chess.com.repo] — Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess
-2. 🎨 [Design (System) Design][design.system.design] · [Repository][design.system.design.repo] — A design system monorepo for building consistent, accessible UI components and documentation
-3. 🍜 [Food & Drink][fdr] · [Repository][fdr.repo] — A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldon's weekly schedule
-4. ⌚ [Forerunner 55][fr55] · [Repository][fr55.repo] — Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP)
-5. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
-6. ⚽ [Soccers][soccers] · [Repository][soccers.repo] — Historical football data platform: ~300k matches and event-level stats in SQLite via Prisma 8, with Mars-notebook analysis posts
+1. 🎨 [Design (System) Design][design.system.design] · [Repository][design.system.design.repo] — A design system monorepo for building consistent, accessible UI components and documentation
+2. 🍜 [Food & Drink][fdr] · [Repository][fdr.repo] — A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldon's weekly schedule
+3. ⌚ [Forerunner 55][fr55] · [Repository][fr55.repo] — Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP)
+4. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
 
 [chess.com]: https://hieudoanm.github.io/chess.com/
 [design.system.design]: https://hieudoanm.github.io/design.system.design/
