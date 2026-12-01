@@ -214,6 +214,16 @@
         url: 'https://github.com/open-cogsci/OpenSesame/pull/841',
         text: '— fixed General-tab checkboxes saved as booleans instead of yes/no strings',
       },
+      {
+        label: 'PR #842',
+        url: 'https://github.com/open-cogsci/OpenSesame/pull/842',
+        text: '— added headless regression tests for response, feedback and sound items',
+      },
+      {
+        label: 'PR #843',
+        url: 'https://github.com/open-cogsci/OpenSesame/pull/843',
+        text: '— added GUI widget tests and fixed a bad notify() call in QtItemStore',
+      },
     ],
   };
 
