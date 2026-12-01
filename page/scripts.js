@@ -201,6 +201,11 @@
         url: 'https://github.com/open-cogsci/OpenSesame/pull/839',
         text: '— added GitHub Actions CI: pytest matrix and codespell',
       },
+      {
+        label: 'PR #841',
+        url: 'https://github.com/open-cogsci/OpenSesame/pull/841',
+        text: '— fixed General-tab checkboxes saved as booleans instead of yes/no strings',
+      },
     ],
   };
 

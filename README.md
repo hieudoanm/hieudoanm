@@ -100,8 +100,10 @@ Buy me a Coffee on [Ko-fi][kofi].
    - [PR #837][opensesame.pr.837]: Added a `macos-installer.sh` script — the official DMG is Intel-only, so the script installs OpenSesame from PyPI into a venv with an `OpenSesame.app` launcher, working natively on Apple Silicon
    - [PR #838][opensesame.pr.838]: Fixed the `help extension`/`help plugin` commands in the embedded browser: a `==` comparison left `folder` undefined, raising `NameError` when opening help files
    - [PR #839][opensesame.pr.839]: Added GitHub Actions CI — a pytest matrix (ubuntu/macos × py3.10/3.13) plus codespell, which previously only ran on a stale branch
+   - [PR #841][opensesame.pr.841]: Fixed the General tab's disable-garbage-collection/bold/italic checkboxes being saved as Python `True`/`False` instead of `'yes'`/`'no'` strings — GC was never actually disabled and the checkboxes appeared unchecked on reopen; added `yes_no_to_bool()` so legacy experiments keep working
 
 [opensesame]: https://github.com/open-cogsci/OpenSesame
 [opensesame.pr.837]: https://github.com/open-cogsci/OpenSesame/pull/837
 [opensesame.pr.838]: https://github.com/open-cogsci/OpenSesame/pull/838
 [opensesame.pr.839]: https://github.com/open-cogsci/OpenSesame/pull/839
+[opensesame.pr.841]: https://github.com/open-cogsci/OpenSesame/pull/841
