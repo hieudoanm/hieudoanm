@@ -93,6 +93,7 @@ const APPS: &[&str] = &[
     "design.system.design",
     "fdr",
     "fr55",
+    "hacker.news",
     "linguae",
     "mars",
     "markers",

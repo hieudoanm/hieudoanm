@@ -79,11 +79,13 @@ Buy me a Coffee on [Ko-fi][kofi].
 2. 🍜 [Food & Drink][fdr] · [Repository][fdr.repo] — A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldon's weekly schedule
 3. ⌚ [Forerunner 55][fr55] · [Repository][fr55.repo] — Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP)
 4. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
+5. 📰 [Hacker News][hacker.news] · [Repository][hacker.news.repo] — Hacker News companion: browser extension for login/reset pages, a top-posts site, and Tauri mobile apps
 
 [chess.com]: https://hieudoanm.github.io/chess.com/
 [design.system.design]: https://hieudoanm.github.io/design.system.design/
 [fdr]: https://hieudoanm.github.io/fdr/
 [fr55]: https://hieudoanm.github.io/fr55/
+[hacker.news]: https://hieudoanm.github.io/hacker.news/
 [neo.bank]: https://hieudoanm.github.io/neo.bank/
 [soccers]: https://hieudoanm.github.io/soccers/
 
@@ -91,6 +93,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 [design.system.design.repo]: https://github.com/hieudoanm/design.system.design/
 [fdr.repo]: https://github.com/hieudoanm/fdr/
 [fr55.repo]: https://github.com/hieudoanm/fr55/
+[hacker.news.repo]: https://github.com/hieudoanm/hacker.news
 [neo.bank.repo]: https://github.com/hieudoanm/neo.bank/
 [soccers.repo]: https://github.com/hieudoanm/soccers
 

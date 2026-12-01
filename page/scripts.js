@@ -129,6 +129,14 @@
       repo: 'https://github.com/hieudoanm/fr55',
     },
     {
+      slug: 'hacker.news',
+      title: 'Hacker News',
+      imgAlt: 'Hacker News screenshot',
+      desc: 'Hacker News companion — browser extension, top-posts site, and Tauri mobile apps.',
+      url: 'https://hieudoanm.github.io/hacker.news/',
+      repo: 'https://github.com/hieudoanm/hacker.news',
+    },
+    {
       slug: 'neo.bank',
       title: 'NEO Bank',
       imgAlt: 'NEO Bank screenshot',
