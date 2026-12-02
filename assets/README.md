@@ -4,19 +4,28 @@ Static assets for the profile README and the `page/` landing site.
 
 ## Contents
 
-| Path                                               | Purpose                                                        |
-| -------------------------------------------------- | -------------------------------------------------------------- |
-| [`branding/`](branding/)                           | Images and vectors used in the GitHub profile README           |
-| `branding/svg/`                                    | Source SVGs (`logo.svg`, `og.svg` for the OpenGraph card)      |
-| `branding/images/`                                 | Raster exports (`logo.png`, `og.png`)                          |
-| [`branding/svg-to-png.sh`](branding/svg-to-png.sh) | Converts every SVG under a directory to PNG via `rsvg-convert` |
+| Path                                | Purpose                                                          |
+| ----------------------------------- | ---------------------------------------------------------------- |
+| [`branding/`](branding/)            | Images and vectors used in the GitHub profile README and `page/` |
+| `branding/svg/`                     | Source SVGs (`logo.svg`, `og.svg` for the OpenGraph card)        |
+| `branding/png/`                     | Raster exports (`logo.png`, `og.png`) — generated, do not edit  |
+| [`svg-to-png.sh`](svg-to-png.sh)    | Converts every `assets/**/svg/*.svg` to a sibling PNG            |
+| [`sync-assets.sh`](sync-assets.sh)  | Renders branding into `page/` (`og.png`, favicons, touch icon)   |
 
 ## Regenerating branding PNGs
 
 ```sh
 brew install librsvg   # provides rsvg-convert
-./assets/branding/svg-to-png.sh assets/branding
+./assets/svg-to-png.sh
 ```
+
+## Syncing into `page/`
+
+```sh
+./assets/sync-assets.sh   # og.png + favicon-32.png + apple-touch-icon.png + favicon.ico
+```
+
+(`sync-assets.sh` also needs ImageMagick for `favicon.ico` — `brew install imagemagick`.)
 
 ## App screenshots
 

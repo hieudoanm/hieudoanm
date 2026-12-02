@@ -6,7 +6,8 @@ Conventions and commands for working in this repository.
 
 - `README.md` — GitHub profile README (the repo is the `hieudoanm` profile repo content)
 - `page/` — static landing page (plain HTML/CSS, no build step); deployed to GitHub Pages
-- `assets/` — static assets; `branding/` holds README images/SVGs and `svg-to-png.sh`
+- `assets/` — static assets; `branding/` holds README/`page/` images and SVGs;
+  `svg-to-png.sh` regenerates PNGs, `sync-assets.sh` renders them into `page/`
 - `scripts/shell/` — standalone Bash utilities (self-contained, executable)
 - `crates/` — Cargo workspace: `snap` (Firefox screenshots) and `harness`
   (MCP client + LLM agent loop; `hieudoanm-tools` also serves the toolbox
@@ -27,8 +28,9 @@ make snap-build                                       # cargo build --release
 via `FIREFOX_BINARY` (Firefox Developer Edition is installed at
 `/Applications/Firefox Developer Edition.app`).
 
-Regenerate branding PNGs: `./assets/branding/svg-to-png.sh assets/branding`
-(requires `brew install librsvg`).
+Regenerate branding PNGs: `./assets/svg-to-png.sh` (requires
+`brew install librsvg`); render them into `page/`: `./assets/sync-assets.sh`
+(ImageMagick needed for `favicon.ico`).
 
 Rust crates live in the `crates/` Cargo workspace — build with
 `cargo build -p snap` / `cargo build -p harness` from the repo root.

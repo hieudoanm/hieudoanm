@@ -14,7 +14,7 @@ frameworks, no dependencies.
 | `scripts.js`                        | Contribution data (`CONTRIB`) + list renderer          |
 | `images/readme/`                    | Full-page GitHub README captures, `<app>.png`             |
 | `favicon.*`, `apple-touch-icon.png` | Icons (generated from `assets/branding/svg/logo.svg`)     |
-| `og.png`                            | OpenGraph image (copy of `assets/branding/images/og.png`) |
+| `og.png`                            | OpenGraph image (rendered from `assets/branding/svg/og.svg` by `assets/sync-assets.sh`) |
 | `robots.txt`, `humans.txt`          | Crawler/credit metadata                                   |
 | `.well-known/security.txt`          | Security contact (RFC 9116)                               |
 | `site.webmanifest`                  | Web app manifest                                          |
