@@ -160,6 +160,14 @@
       url: 'https://hieudoanm.github.io/macron/',
       repo: 'https://github.com/hieudoanm/macron',
     },
+    {
+      slug: 'brain.three.js',
+      title: 'Brain.Three.js',
+      imgAlt: 'Brain.Three.js screenshot',
+      desc: 'Interactive 3D brain — GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders.',
+      url: 'https://hieudoanm.github.io/brain.three.js/',
+      repo: 'https://github.com/hieudoanm/brain.three.js',
+    },
   ];
 
   var DS = [

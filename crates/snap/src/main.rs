@@ -86,6 +86,7 @@ const APPS_BASE: &str = "https://hieudoanm.github.io";
 const APPS: &[&str] = &[
     "api",
     "backers",
+    "brain.three.js",
     "browsers",
     "chess",
     "chess.com",

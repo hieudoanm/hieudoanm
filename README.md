@@ -83,6 +83,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 4. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
 5. 🦜 [Disco][disco] · [Repository][disco.repo] — Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game — Next.js + Tauri
 6. 🔤 [Macron][macron] · [Repository][macron.repo] — WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages
+7. 🧠 [Brain.Three.js][brain.three.js] · [Repository][brain.three.js.repo] — Interactive 3D brain visualizations — a GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders
 
 [design.system.design]: https://hieudoanm.github.io/design.system.design/
 [fdr]: https://hieudoanm.github.io/fdr/
@@ -91,6 +92,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 [soccers]: https://hieudoanm.github.io/soccers/
 [disco]: https://github.com/hieudoanm/disco
 [macron]: https://hieudoanm.github.io/macron/
+[brain.three.js]: https://hieudoanm.github.io/brain.three.js/
 
 [design.system.design.repo]: https://github.com/hieudoanm/design.system.design/
 [fdr.repo]: https://github.com/hieudoanm/fdr/
@@ -99,6 +101,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 [soccers.repo]: https://github.com/hieudoanm/soccers
 [disco.repo]: https://github.com/hieudoanm/disco
 [macron.repo]: https://github.com/hieudoanm/macron
+[brain.three.js.repo]: https://github.com/hieudoanm/brain.three.js
 
 ## Companion Apps
 
