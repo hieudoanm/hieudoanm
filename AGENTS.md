@@ -5,49 +5,47 @@ Conventions and commands for working in this repository.
 ## Structure
 
 - `README.md` — GitHub profile README (the repo is the `hieudoanm` profile repo content)
-- `page/` — static landing page (plain HTML/CSS, no build step); deployed to GitHub Pages
-- `assets/` — static assets; `branding/` holds README/`page/` images and SVGs;
-  `svg-to-png.sh` regenerates PNGs, `sync-assets.sh` renders them into `page/`
+- `assets/` — static assets; `branding/` holds README images and SVGs;
+  `svg-to-png.sh` regenerates PNGs
 - `scripts/shell/` — standalone Bash utilities (self-contained, executable)
-- `crates/` — Cargo workspace: `snap` (Firefox screenshots) and `harness`
-  (MCP client + LLM agent loop; `hieudoanm-tools` also serves the toolbox
-  commands under `src/tools/`)
-- `notes/` — design rules and other notes (`ai-unslop-design.md` applies to `page/`)
+- `crates/` — Cargo workspace: `harness` (MCP client + LLM agent loop;
+  `hieudoanm-tools` also serves the toolbox commands under `src/tools/`)
+- `packages/landing` — Next.js 16 static-export linktree
+  (`@hieudoanm/landing`) → GitHub Pages at `https://hieudoanm.github.io/hieudoanm/`
+- `notes/` — design rules and other notes (`ai-unslop-design.md`)
+
+The personal site lives in the sibling repo `hieudoanm.github.io`
+(`packages/landing`, deployed to `https://hieudoanm.github.io/`).
 
 ## Commands
 
 ```sh
-make snap SNAP_ARGS="https://example.com -o shot.png"   # one screenshot
-make snap-readmes                                     # all README READMEs -> page/images/readme/
-make snap-downloads                                   # all app /downloads/ pages -> page/images/downloads/
-make snap-releases                                    # all GitHub Releases pages -> page/images/releases/
-make snap-build                                       # cargo build --release
+make crates-build    # cargo build --workspace
+make harness-build   # cargo build --release -p harness
+make harness-run     # cargo run -p harness -- <args>
+
+pnpm install         # JS workspace deps (packages/landing)
+pnpm dev             # landing dev server via turbo
+pnpm build           # turbo build (static export → packages/landing/out)
+pnpm lint / typecheck / test / format
 ```
 
-`snap`/`snap-readmes`/`snap-downloads`/`snap-releases` auto-start `geckodriver` if needed. Firefox is selected
-via `FIREFOX_BINARY` (Firefox Developer Edition is installed at
-`/Applications/Firefox Developer Edition.app`).
-
 Regenerate branding PNGs: `./assets/svg-to-png.sh` (requires
-`brew install librsvg`); render them into `page/`: `./assets/sync-assets.sh`
-(ImageMagick needed for `favicon.ico`).
+`brew install librsvg`); `packages/landing/public/` copies of
+`assets/branding/` must be re-copied when the brand changes.
 
 Rust crates live in the `crates/` Cargo workspace — build with
-`cargo build -p snap` / `cargo build -p harness` from the repo root.
+`cargo build -p harness` from the repo root. Per-package conventions live in
+`packages/landing/AGENTS.md`.
 
 ## Conventions
 
-- `page/` must stay dependency-free: no frameworks, no JS build, relative
-  paths only (must work over `file://` and GitHub Pages). A small vanilla
-  script is allowed — see `page/scripts.js`.
-- Screenshots are 1280×640 (2:1); keep `images/` files at that size.
-- Never add Chromium/Chrome-based screenshot tooling — Firefox only.
 - Follow `notes/ai-unslop-design.md` for anything user-facing.
-- `security.txt` expiry (`page/.well-known/security.txt`) must be bumped
-  yearly.
+- External links use `target="_blank" rel="noopener noreferrer"`.
 
 ## Validation
 
-Serve `page/` (`python3 -m http.server 8000` from repo root) and click through
-both views and the accordions; `cargo build -p snap` / `-p harness` for crate
-changes.
+`cargo fmt --all -- --check`, `cargo clippy --all-targets -- -D warnings`,
+and `cargo test --all-targets` (see `.github/workflows/ci.yaml`); landing:
+`pnpm lint` + `pnpm typecheck` + `pnpm build` (static export must produce
+`packages/landing/out/`).

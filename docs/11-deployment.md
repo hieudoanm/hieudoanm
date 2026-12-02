@@ -1,9 +1,11 @@
 # 11 — Deployment
 
 - **Profile/README** — rendered by GitHub directly; no deploy step.
-- **Page** — `page/` deploys to GitHub Pages (repo is the profile repo;
-  Pages serves the directory per repo settings).
+- **Site** — deployed from `hieudoanm.github.io` (`packages/landing`
+  static export → GitHub Pages at `https://hieudoanm.github.io/`).
 - **Crates** — local builds via `cargo build -p <crate>`; no published
   binaries required.
-- **Assets** — regenerate PNGs with `./assets/branding/svg-to-png.sh
-  assets/branding` (needs `brew install librsvg`).
+- **Assets** — regenerate PNGs with `./assets/svg-to-png.sh`
+  (needs `brew install librsvg`).
+- **CI** — `.github/workflows/ci.yaml` runs the Rust quality gate on
+  `master`; no Pages deploy from this repo.

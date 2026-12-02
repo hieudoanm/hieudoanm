@@ -1,7 +1,8 @@
 # 07 — UI/UX Design
 
-- **`page/`** — dependency-free static design governed by
-  `notes/ai-unslop-design.md`: no filler, real content, minimal JS.
+- **Site** — `hieudoanm.github.io/packages/landing` (Next.js + Tailwind +
+  DaisyUI) governed by `notes/ai-unslop-design.md`: no filler, real
+  content.
 - **README** — GitHub-flavored markdown profile; badges/images from
   `assets/branding`.
 - **Images** — all screenshots normalized to 1280×640 (2:1).

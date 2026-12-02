@@ -15,7 +15,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 <!-- Profile -->
 
 [hieudoanm]: https://hieudoanm.github.io
-[resume]: https://hieudoanm.github.io/resume
+[resume]: https://hieudoanm.github.io
 [linkedin]: https://www.linkedin.com/in/hieudoanm/
 [twitter]: https://x.com/hieudoanm
 [kofi]: https://ko-fi.com/hieudoan

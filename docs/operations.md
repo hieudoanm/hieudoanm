@@ -1,34 +1,34 @@
 # Operations — hieudoanm
 
-## Screenshot workflow
+## Asset workflow
 
 ```bash
-make snap SNAP_ARGS="https://example.com -o shot.png"   # one-off
-make snap-readmes     # README READMEs → page/images/readme/
-make snap-downloads   # /downloads/ pages → page/images/downloads/
-make snap-releases    # GitHub Releases pages → page/images/releases/
-make snap-build       # cargo build --release
+./assets/svg-to-png.sh   # branding SVG → PNG (needs librsvg)
+```
+
+Commit regenerated PNGs in the same change as the SVG edit.
+
+## Site assets (hieudoanm.github.io)
+
+```bash
+cd ../hieudoanm.github.io/packages/landing
+python3 scripts/query-landing.py --projects    # portfolio screenshots
+python3 scripts/query-downloads.py             # release assets → downloads.json
 ```
 
 Prereqs: Firefox (Developer Edition via `FIREFOX_BINARY`), geckodriver on
-PATH (auto-started by the targets).
+PATH (auto-started).
 
 ## Rust crates
 
 ```bash
-cargo build -p snap
 cargo build -p harness
 cargo test            # workspace tests where present
 ```
 
-## Assets
+## Checks
 
-```bash
-./assets/branding/svg-to-png.sh assets/branding   # needs librsvg
-```
-
-## Page checks
-
-- Open `page/index.html` via `file://` — must work (relative paths only).
-- Verify `page/.well-known/security.txt` expiry yearly.
+- README links resolve (`hieudoanm.github.io`, LinkedIn, etc.).
+- Bump `.well-known/security.txt` expiry yearly — served by
+  `hieudoanm.github.io`.
 - Follow `notes/ai-unslop-design.md` for any user-facing change.

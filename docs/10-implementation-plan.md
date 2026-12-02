@@ -3,10 +3,10 @@
 Delivered:
 
 1. **Profile** — README + branding assets.
-2. **Page** — dependency-free static site → GitHub Pages.
-3. **Screenshot pipeline** — `snap` crate + `make snap-*` targets.
-4. **Tooling crates** — `harness` MCP client/agent loop + tools.
-5. **Utilities** — `scripts/shell/` Bash tools, `notes/` rules.
+2. **Site** — moved to `hieudoanm.github.io/packages/landing`
+   (resume `/`, projects `/projects`, downloads `/downloads`).
+3. **Tooling crates** — `harness` MCP client/agent loop + tools.
+4. **Utilities** — `scripts/shell/` Bash tools, `notes/` rules.
+5. **Specs** — this `docs/` set.
 
-Future candidates: more snap targets, additional harness tools,
-expanded notes.
+Future candidates: additional harness tools, expanded notes.

@@ -2,14 +2,14 @@
 
 See [`operations.md`](operations.md) for the runbook.
 
-- **Screenshot freshness:** `page/images/` drifts as apps change —
-  rerun the relevant `make snap-*` target after app updates.
-- **Firefox only:** never add Chromium/Chrome screenshot tooling; select
-  the binary via `FIREFOX_BINARY`.
-- **geckodriver:** `snap`/`snap-*` auto-start it if needed — ensure it's
-  on PATH or installed.
-- **security.txt:** bump `page/.well-known/security.txt` expiry yearly.
-- **Design rules:** `page/` changes must follow
+- **Branding freshness:** rerun `./assets/svg-to-png.sh` after SVG edits
+  and commit the PNGs in the same change.
+- **Site screenshots/data:** `query-landing.py` / `query-downloads.py`
+  live in `hieudoanm.github.io/packages/landing/scripts/` — run them
+  there after app updates.
+- **security.txt:** the site serves `.well-known/security.txt` from
+  `hieudoanm.github.io` — bump its expiry yearly there.
+- **Design rules:** user-facing changes must follow
   `notes/ai-unslop-design.md`.
-- **Rollback:** Pages redeploys from `master`; images are regenerated
-  artifacts — revert + rerun snap targets.
+- **Rollback:** README/assets changes revert via git; the site deploys
+  from `hieudoanm.github.io` master.

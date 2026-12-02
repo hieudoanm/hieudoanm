@@ -15,10 +15,10 @@ Delivery roadmap
 | 01  | [`01-requirements.md`](01-requirements.md)               | Functional/non-functional requirements                       |
 | 02  | [`02-features.md`](02-features.md)                       | User-visible behaviour                                       |
 | 03  | [`03-user-stories.md`](03-user-stories.md)               | User goals and acceptance scenarios                          |
-| 04  | [`04-architecture.md`](04-architecture.md)               | Repo layout, crate boundaries, page pipeline                 |
-| 05  | [`05-data-model.md`](05-data-model.md)                   | Content/assets model, screenshot specs                       |
-| 06  | [`06-api-specification.md`](06-api-specification.md)     | CLI surfaces (snap, harness), Makefile contract              |
-| 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | Profile page design rules                                    |
+| 04  | [`04-architecture.md`](04-architecture.md)               | Repo layout, crate boundaries                                |
+| 05  | [`05-data-model.md`](05-data-model.md)                   | Content/assets model                                         |
+| 06  | [`06-api-specification.md`](06-api-specification.md)     | CLI surfaces (harness), Makefile contract                    |
+| 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | Design rules for user-facing surfaces                        |
 | 08  | [`08-tech-stack.md`](08-tech-stack.md)                   | Allowed technologies and dependency policy                   |
 | 09  | [`09-testing-strategy.md`](09-testing-strategy.md)       | Test layers, fixtures, acceptance criteria                   |
 | 10  | [`10-implementation-plan.md`](10-implementation-plan.md) | Phased delivery plan                                         |
@@ -29,23 +29,24 @@ Delivery roadmap
 
 ## 1. Product vision
 
-The `hieudoanm` GitHub profile repository: a README profile plus a
-static `page/` landing deployed to GitHub Pages, Rust tooling crates
-(`snap` — Firefox screenshots via geckodriver; `harness` — MCP client +
-LLM agent loop), Bash utilities, and curated notes.
+The `hieudoanm` GitHub profile repository: a README profile plus the assets,
+notes, shell utilities, and Rust tooling that maintain it. The personal site
+(resume, projects, downloads) lives in the sibling repo
+`hieudoanm.github.io` (`packages/landing` → GitHub Pages).
 
 ## 2. Target users
 
-| Persona   | Primary need                     | Desired outcome                  |
-| --------- | -------------------------------- | -------------------------------- |
-| Visitor   | See projects + proof screenshots | Profile README + `page/` site    |
-| Maintainer| Regenerate screenshots/assets    | `make snap-*` targets            |
-| Agent     | Run LLM tooling                  | `harness` crate                  |
+| Persona    | Primary need                  | Desired outcome                    |
+| ---------- | ----------------------------- | ---------------------------------- |
+| Visitor    | See projects + profile        | README + `hieudoanm.github.io` site |
+| Maintainer | Regenerate branding/screenshots | `svg-to-png.sh`, `query-landing.py` |
+| Agent      | Run LLM tooling               | `harness` crate                    |
 
 ## 3. Scope and priorities
 
-- **P0** — Profile README + `page/` static site on GitHub Pages.
-- **P1** — `snap`/`harness` crates, `scripts/shell/` utilities, notes.
+- **P0** — Profile README rendered by GitHub.
+- **P1** — `harness` crate, `scripts/shell/` utilities, `notes/` rules,
+  `assets/` branding pipeline.
 
 ## 4. Functional requirements
 
@@ -56,26 +57,27 @@ See [`01-requirements.md`](01-requirements.md).
 ### Journey A — View the profile
 
 1. Visit `github.com/hieudoanm` → README renders.
-2. Visit `hieudoanm.github.io` → `page/` site linking to the `/projects`
-   catalog (maintained in `hieudoanm.github.io/packages/landing`).
+2. Visit `hieudoanm.github.io` → resume at `/`, projects at `/projects`,
+   downloads at `/downloads` (all in `hieudoanm.github.io/packages/landing`).
 
-### Journey B — Regenerate screenshots
+### Journey B — Regenerate assets
 
-1. `make snap SNAP_ARGS="<url> -o shot.png"` → one-off Firefox capture;
-   `make snap-readmes` / `snap-downloads` / `snap-releases` → bulk captures
-   into `page/images/`.
+1. `./assets/svg-to-png.sh` → branding PNGs (needs `rsvg-convert`).
+2. `python3 scripts/query-landing.py --projects` in `hieudoanm.github.io`
+   → project card screenshots.
+3. `python3 scripts/query-downloads.py` in `hieudoanm.github.io` →
+   `downloads.json` for the `/downloads` page.
 
 ## 6. Application surface
 
-| Surface          | Purpose                                   |
-| ---------------- | ----------------------------------------- |
-| `README.md`      | GitHub profile README (the repo IS the profile) |
-| `page/`          | Dependency-free static site → GitHub Pages|
-| `crates/snap`    | Firefox screenshot CLI (geckodriver)      |
+| Surface          | Purpose                                        |
+| ---------------- | ---------------------------------------------- |
+| `README.md`      | GitHub profile README (the repo IS the profile)|
 | `crates/harness` | MCP client + LLM agent loop; `hieudoanm-tools` toolbox |
-| `scripts/shell/` | Standalone Bash utilities                 |
-| `notes/`         | Design rules (e.g. `ai-unslop-design.md`)|
-| `assets/`        | Branding + `svg-to-png.sh`                |
+| `scripts/shell/` | Standalone Bash utilities                      |
+| `notes/`         | Design rules (e.g. `ai-unslop-design.md`)      |
+| `assets/`        | Branding + `svg-to-png.sh`                     |
+| `docs/`          | This specification set                         |
 
 ## 7. Technical architecture
 
@@ -83,8 +85,8 @@ See [`04-architecture.md`](04-architecture.md) and [`architecture.md`](architect
 
 ## 8. Current implementation status
 
-Profile live; `page/` deployed; `snap`/`harness` crates build via cargo;
-`make snap-*` targets regenerate screenshot sets.
+Profile live; site deployed from `hieudoanm.github.io`; `harness` builds via
+cargo; CI runs fmt/clippy/tests on `master`.
 
 ## 9. Non-functional requirements
 
