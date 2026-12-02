@@ -34,20 +34,22 @@ Buy me a Coffee on [Ko-fi][kofi].
 3. 🕸️ [Browsers][browsers] · [Repository][browsers.repo] — A Servo-powered browser runtime as a library, CLI, and HTTP server — headless screenshots, scraping, and MCP tools from one Rust binary
 4. ♟️ [Chess][chess] · [Repository][chess.repo] — A UCI-compatible chess engine in Rust — alpha-beta search, incremental NNUE evaluation, and an MCP server for AI agents
 5. 🎨 [Colors][colors] · [Repository][colors.repo] — Colour toolkit in Rust — convert any notation, generate palettes and schemes, check contrast — CLI plus 17 WASM-powered tools in the browser
-6. 🔑 [Free.tokens][free.tokens] · [Repository][free.tokens.repo] — Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing
-7. 🏷️ [Markers][markers] · [Repository][markers.repo] — Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust
-8. 🐒 [Monkey][monkey] · [Repository][monkey.repo] — The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration
-9. 🎴 [OpenDeck][open.deck] · [Repository][open.deck.repo] — Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions
-10. 📄 [Resume][resume.app] · [Repository][resume.repo] — Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages
-11. 🔍 [Tracers][tracers] · [Repository][tracers.repo] — A high-performance, multi-language code intelligence and graph analysis tool
-12. 🎙️ [Transcribers][transcribers] · [Repository][transcribers.repo] — Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp
-13. 🖼️ [Vectors][vectors] · [Repository][vectors.repo] — Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline
+6. 🍜 [Food & Drink][fdr] · [Repository][fdr.repo] — A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldon's weekly schedule
+7. 🔑 [Free.tokens][free.tokens] · [Repository][free.tokens.repo] — Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing
+8. 🏷️ [Markers][markers] · [Repository][markers.repo] — Markdown → static site generator plus a GROBID PDF→Markdown pipeline with a searchable corpus, MCP server, and Tauri desktop app — all in Rust
+9. 🐒 [Monkey][monkey] · [Repository][monkey.repo] — The Rust-powered developer toolchain for Monkey C / Garmin Connect IQ — CLI, language server, MCP server, VS Code and Zed extensions, SDK build/run/test orchestration
+10. 🎴 [OpenDeck][open.deck] · [Repository][open.deck.repo] — Turn an old phone into a Steam Deck-style remote desktop companion — Rust screen-capture server, Android/iOS clients, native desktop companions
+11. 📄 [Resume][resume.app] · [Repository][resume.repo] — Rust CLI that renders YAML resumes to Markdown, HTML, and PDF — plus a browser resume editor on GitHub Pages
+12. 🔍 [Tracers][tracers] · [Repository][tracers.repo] — A high-performance, multi-language code intelligence and graph analysis tool
+13. 🎙️ [Transcribers][transcribers] · [Repository][transcribers.repo] — Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp
+14. 🖼️ [Vectors][vectors] · [Repository][vectors.repo] — Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline
 
 [api]: https://hieudoanm.github.io/api/
 [backers]: https://hieudoanm.github.io/backers/
 [browsers]: https://hieudoanm.github.io/browsers/
 [chess]: https://hieudoanm.github.io/chess/
 [colors]: https://hieudoanm.github.io/colors/
+[fdr]: https://hieudoanm.github.io/fdr/
 [free.tokens]: https://github.com/hieudoanm/free.tokens
 [linguae]: https://hieudoanm.github.io/linguae/
 [markers]: https://hieudoanm.github.io/markers/
@@ -65,6 +67,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 [browsers.repo]: https://github.com/hieudoanm/browsers
 [chess.repo]: https://github.com/hieudoanm/chess
 [colors.repo]: https://github.com/hieudoanm/colors
+[fdr.repo]: https://github.com/hieudoanm/fdr/
 [free.tokens.repo]: https://github.com/hieudoanm/free.tokens
 [linguae.repo]: https://github.com/hieudoanm/linguae
 [markers.repo]: https://github.com/hieudoanm/markers
@@ -82,15 +85,13 @@ Buy me a Coffee on [Ko-fi][kofi].
 1. 🧠 [Brain.Three.js][brain.three.js] · [Repository][brain.three.js.repo] — Interactive 3D brain visualizations — a GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders
 2. 🎨 [Design (System) Design][design.system.design] · [Repository][design.system.design.repo] — A design system monorepo for building consistent, accessible UI components and documentation
 3. 🦜 [Disco][disco] · [Repository][disco.repo] — Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game — Next.js + Tauri
-4. 🍜 [Food & Drink][fdr] · [Repository][fdr.repo] — A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldon's weekly schedule
-5. ⌚ [Forerunner 55][fr55] · [Repository][fr55.repo] — Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP)
-6. 🔤 [Macron][macron] · [Repository][macron.repo] — WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages
-7. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
+4. ⌚ [Forerunner 55][fr55] · [Repository][fr55.repo] — Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP)
+5. 🔤 [Macron][macron] · [Repository][macron.repo] — WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages
+6. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
 
 [brain.three.js]: https://hieudoanm.github.io/brain.three.js/
 [design.system.design]: https://hieudoanm.github.io/design.system.design/
 [disco]: https://github.com/hieudoanm/disco
-[fdr]: https://hieudoanm.github.io/fdr/
 [fr55]: https://hieudoanm.github.io/fr55/
 [macron]: https://hieudoanm.github.io/macron/
 [neo.bank]: https://hieudoanm.github.io/neo.bank/
@@ -99,7 +100,6 @@ Buy me a Coffee on [Ko-fi][kofi].
 [brain.three.js.repo]: https://github.com/hieudoanm/brain.three.js
 [design.system.design.repo]: https://github.com/hieudoanm/design.system.design/
 [disco.repo]: https://github.com/hieudoanm/disco
-[fdr.repo]: https://github.com/hieudoanm/fdr/
 [fr55.repo]: https://github.com/hieudoanm/fr55/
 [macron.repo]: https://github.com/hieudoanm/macron
 [neo.bank.repo]: https://github.com/hieudoanm/neo.bank/
