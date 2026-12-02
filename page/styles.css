@@ -246,7 +246,7 @@ h2 {
 .view-toggle label + label {
   border-left: 1px solid var(--border);
 }
-.view-toggle:has(#view-gallery:checked) label[for=view-gallery], .view-toggle:has(#mini-view-gallery:checked) label[for=mini-view-gallery], .view-toggle:has(#showcase-view-gallery:checked) label[for=showcase-view-gallery], .view-toggle:has(#ds-view-gallery:checked) label[for=ds-view-gallery], .view-toggle:has(#view-list:checked) label[for=view-list], .view-toggle:has(#mini-view-list:checked) label[for=mini-view-list], .view-toggle:has(#showcase-view-list:checked) label[for=showcase-view-list], .view-toggle:has(#ds-view-list:checked) label[for=ds-view-list] {
+.view-toggle:has(#view-gallery:checked) label[for=view-gallery], .view-toggle:has(#mini-view-gallery:checked) label[for=mini-view-gallery], .view-toggle:has(#showcase-view-gallery:checked) label[for=showcase-view-gallery], .view-toggle:has(#ds-view-gallery:checked) label[for=ds-view-gallery], .view-toggle:has(#companion-view-gallery:checked) label[for=companion-view-gallery], .view-toggle:has(#view-list:checked) label[for=view-list], .view-toggle:has(#mini-view-list:checked) label[for=mini-view-list], .view-toggle:has(#showcase-view-list:checked) label[for=showcase-view-list], .view-toggle:has(#ds-view-list:checked) label[for=ds-view-list], .view-toggle:has(#companion-view-list:checked) label[for=companion-view-list] {
   background: var(--accent);
   color: #ffffff;
 }
@@ -254,10 +254,12 @@ h2 {
 .view-toggle #mini-view-gallery:focus-visible ~ label[for=mini-view-gallery],
 .view-toggle #showcase-view-gallery:focus-visible ~ label[for=showcase-view-gallery],
 .view-toggle #ds-view-gallery:focus-visible ~ label[for=ds-view-gallery],
+.view-toggle #companion-view-gallery:focus-visible ~ label[for=companion-view-gallery],
 .view-toggle #view-list:focus-visible ~ label[for=view-list],
 .view-toggle #mini-view-list:focus-visible ~ label[for=mini-view-list],
 .view-toggle #showcase-view-list:focus-visible ~ label[for=showcase-view-list],
-.view-toggle #ds-view-list:focus-visible ~ label[for=ds-view-list] {
+.view-toggle #ds-view-list:focus-visible ~ label[for=ds-view-list],
+.view-toggle #companion-view-list:focus-visible ~ label[for=companion-view-list] {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
@@ -265,26 +267,30 @@ h2 {
 /* List view (accordion) — one app per row, full width. */
 section:has(#view-list:checked) .grid,
 section:has(#showcase-view-list:checked) .grid,
-section:has(#ds-view-list:checked) .grid {
+section:has(#ds-view-list:checked) .grid,
+section:has(#companion-view-list:checked) .grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0.5rem;
 }
 section:has(#view-list:checked) .card,
 section:has(#showcase-view-list:checked) .card,
-section:has(#ds-view-list:checked) .card {
+section:has(#ds-view-list:checked) .card,
+section:has(#companion-view-list:checked) .card {
   flex: 1;
   min-width: 0;
   padding: 0.5rem 0.875rem;
 }
 section:has(#view-list:checked) .card > img,
 section:has(#showcase-view-list:checked) .card > img,
-section:has(#ds-view-list:checked) .card > img {
+section:has(#ds-view-list:checked) .card > img,
+section:has(#companion-view-list:checked) .card > img {
   display: none;
 }
 section:has(#view-list:checked) .card-body,
 section:has(#showcase-view-list:checked) .card-body,
-section:has(#ds-view-list:checked) .card-body {
+section:has(#ds-view-list:checked) .card-body,
+section:has(#companion-view-list:checked) .card-body {
   display: grid;
   flex: 1;
   min-width: 0;
@@ -296,25 +302,29 @@ section:has(#ds-view-list:checked) .card-body {
 }
 section:has(#view-list:checked) .card-title,
 section:has(#showcase-view-list:checked) .card-title,
-section:has(#ds-view-list:checked) .card-title {
+section:has(#ds-view-list:checked) .card-title,
+section:has(#companion-view-list:checked) .card-title {
   grid-area: title;
   cursor: pointer;
 }
 section:has(#view-list:checked) .card-title::after,
 section:has(#showcase-view-list:checked) .card-title::after,
-section:has(#ds-view-list:checked) .card-title::after {
+section:has(#ds-view-list:checked) .card-title::after,
+section:has(#companion-view-list:checked) .card-title::after {
   content: "▸";
   margin-left: 0.5rem;
   color: var(--text-muted);
 }
 section:has(#view-list:checked) .grid li:has(input:checked) .card-title::after,
 section:has(#showcase-view-list:checked) .grid li:has(input:checked) .card-title::after,
-section:has(#ds-view-list:checked) .grid li:has(input:checked) .card-title::after {
+section:has(#ds-view-list:checked) .grid li:has(input:checked) .card-title::after,
+section:has(#companion-view-list:checked) .grid li:has(input:checked) .card-title::after {
   content: "▾";
 }
 section:has(#view-list:checked) .card-desc,
 section:has(#showcase-view-list:checked) .card-desc,
-section:has(#ds-view-list:checked) .card-desc {
+section:has(#ds-view-list:checked) .card-desc,
+section:has(#companion-view-list:checked) .card-desc {
   grid-area: desc;
   height: 0;
   overflow: hidden;
@@ -323,19 +333,22 @@ section:has(#ds-view-list:checked) .card-desc {
 }
 section:has(#view-list:checked) .grid li:has(input:checked) .card-desc,
 section:has(#showcase-view-list:checked) .grid li:has(input:checked) .card-desc,
-section:has(#ds-view-list:checked) .grid li:has(input:checked) .card-desc {
+section:has(#ds-view-list:checked) .grid li:has(input:checked) .card-desc,
+section:has(#companion-view-list:checked) .grid li:has(input:checked) .card-desc {
   height: auto;
   visibility: visible;
 }
 section:has(#view-list:checked) .card-actions,
 section:has(#showcase-view-list:checked) .card-actions,
-section:has(#ds-view-list:checked) .card-actions {
+section:has(#ds-view-list:checked) .card-actions,
+section:has(#companion-view-list:checked) .card-actions {
   grid-area: actions;
   margin-top: 0;
 }
 section:has(#view-list:checked) .card-badges,
 section:has(#showcase-view-list:checked) .card-badges,
-section:has(#ds-view-list:checked) .card-badges {
+section:has(#ds-view-list:checked) .card-badges,
+section:has(#companion-view-list:checked) .card-badges {
   display: none;
 }
 
@@ -462,7 +475,8 @@ section:has(#ds-view-list:checked) .card-badges {
 
 /* List view hides the screenshot — hide its scrim too. */
 section:has(#view-list:checked) .grid .card::after,
-section:has(#showcase-view-list:checked) .grid .card::after {
+section:has(#showcase-view-list:checked) .grid .card::after,
+section:has(#companion-view-list:checked) .grid .card::after {
   display: none;
 }
 
@@ -487,7 +501,8 @@ section:has(#showcase-view-list:checked) .grid .card::after {
 }
 
 section:has(#view-gallery:checked) .grid .card-desc,
-section:has(#showcase-view-gallery:checked) .grid .card-desc {
+section:has(#showcase-view-gallery:checked) .grid .card-desc,
+section:has(#companion-view-gallery:checked) .grid .card-desc {
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;

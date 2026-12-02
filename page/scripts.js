@@ -129,14 +129,6 @@
       repo: 'https://github.com/hieudoanm/fr55',
     },
     {
-      slug: 'hacker.news',
-      title: 'Hacker News',
-      imgAlt: 'Hacker News screenshot',
-      desc: 'Hacker News companion — browser extension, top-posts site, and Tauri mobile apps.',
-      url: 'https://hieudoanm.github.io/hacker.news/',
-      repo: 'https://github.com/hieudoanm/hacker.news',
-    },
-    {
       slug: 'neo.bank',
       title: 'NEO Bank',
       imgAlt: 'NEO Bank screenshot',
@@ -179,6 +171,17 @@
       url: 'https://hieudoanm.github.io/linguae/',
       repo: 'https://github.com/hieudoanm/linguae',
     },
+  ];
+
+  var COMPANION = [
+    {
+      slug: 'claude.ai',
+      title: 'Claude.ai',
+      imgAlt: 'Claude.ai screenshot',
+      desc: 'Claude usage tracker — browser extension showing 5-hour session and weekly plan limits on claude.ai.',
+      url: 'https://hieudoanm.github.io/claude.ai/',
+      repo: 'https://github.com/hieudoanm/claude.ai',
+    },
     {
       slug: 'chess.com',
       title: 'Chess.com',
@@ -186,6 +189,22 @@
       desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
       url: 'https://hieudoanm.github.io/chess.com/',
       repo: 'https://github.com/hieudoanm/chess.com',
+    },
+    {
+      slug: 'hacker.news',
+      title: 'Hacker News',
+      imgAlt: 'Hacker News screenshot',
+      desc: 'Hacker News companion — browser extension, top-posts site, and Tauri mobile apps.',
+      url: 'https://hieudoanm.github.io/hacker.news/',
+      repo: 'https://github.com/hieudoanm/hacker.news',
+    },
+    {
+      slug: 'instagram.com',
+      title: 'Instagram',
+      imgAlt: 'Instagram screenshot',
+      desc: 'Instagram image downloader — browser extension that saves post and carousel images in full resolution via the right-click menu.',
+      url: 'https://hieudoanm.github.io/instagram.com/',
+      repo: 'https://github.com/hieudoanm/instagram.com',
     },
   ];
 
@@ -377,6 +396,9 @@
     showcaseCountEl.textContent = '(' + SHOWCASE.length + ')';
   var dsCountEl = document.getElementById('ds-count');
   if (dsCountEl) dsCountEl.textContent = '(' + DS.length + ')';
+  var companionCountEl = document.getElementById('companion-count');
+  if (companionCountEl)
+    companionCountEl.textContent = '(' + COMPANION.length + ')';
 
   var searchInput = document.getElementById('app-search');
 
@@ -432,6 +454,7 @@
     renderDataset('app-list', APPS, 'apps', q);
     renderDataset('showcase-list', SHOWCASE, 'showcase', q);
     renderDataset('ds-list', DS, 'ds', q);
+    renderDataset('companion-list', COMPANION, 'companion', q);
 
     // Open Contribution: single card, hide the whole section on no match.
     var contribSection = sectionOf('contrib-list');
