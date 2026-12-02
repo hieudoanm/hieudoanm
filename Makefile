@@ -22,11 +22,6 @@ GECKODRIVER_GUARD = \
 snap:
 	@$(GECKODRIVER_GUARD) GECKODRIVER_URL="$(GECKODRIVER_URL)" cargo run -p snap --release -- $(SNAP_ARGS)
 
-# Capture all apps listed in the README to page/images/landing/<app>.png
-# Usage: make snap-apps SNAP_ARGS="--settle 500"
-snap-apps:
-	@$(GECKODRIVER_GUARD) GECKODRIVER_URL="$(GECKODRIVER_URL)" cargo run -p snap --release -- --apps $(SNAP_ARGS)
-
 # Capture all apps' GitHub READMEs (full page) to page/images/readme/<app>.png
 # Usage: make snap-readmes SNAP_ARGS="--settle 500"
 snap-readmes:

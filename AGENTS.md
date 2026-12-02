@@ -17,14 +17,13 @@ Conventions and commands for working in this repository.
 
 ```sh
 make snap SNAP_ARGS="https://example.com -o shot.png"   # one screenshot
-make snap-apps                                        # all README apps -> page/images/landing/
 make snap-readmes                                     # all README READMEs -> page/images/readme/
 make snap-downloads                                   # all app /downloads/ pages -> page/images/downloads/
 make snap-releases                                    # all GitHub Releases pages -> page/images/releases/
 make snap-build                                       # cargo build --release
 ```
 
-`snap`/`snap-apps`/`snap-readmes` auto-start `geckodriver` if needed. Firefox is selected
+`snap`/`snap-readmes`/`snap-downloads`/`snap-releases` auto-start `geckodriver` if needed. Firefox is selected
 via `FIREFOX_BINARY` (Firefox Developer Edition is installed at
 `/Applications/Firefox Developer Edition.app`).
 

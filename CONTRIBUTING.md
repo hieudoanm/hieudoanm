@@ -18,7 +18,7 @@ Thanks for contributing to the `hieudoanm` profile repository.
 - `page/` must stay dependency-free: no frameworks, no JS build system,
   relative paths only (must work over `file://` and GitHub Pages). A small
   vanilla script is allowed.
-- Screenshots are 1280×640 (2:1); keep `images/landing/` files at that size.
+- Screenshots are 1280×640 (2:1); keep `images/` files at that size.
 - Never add Chromium/Chrome-based screenshot tooling — Firefox only.
 - Follow `notes/ai-unslop-design.md` for anything user-facing.
 - Bump the `security.txt` expiry in `page/.well-known/security.txt` yearly.

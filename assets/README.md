@@ -20,11 +20,10 @@ brew install librsvg   # provides rsvg-convert
 
 ## App screenshots
 
-Screenshots of the projects listed in the README are **not** stored here.
-They live in [`page/images/landing/`](../page/images/landing/) next to the landing page and
-are captured with the [`snap`](../crates/snap/README.md) tool:
+Project card screenshots live in
+[`hieudoanm.github.io/packages/landing/public/projects/`](https://github.com/hieudoanm/hieudoanm.github.io/tree/master/packages/landing/public/projects)
+and are captured with the [`snap`](../crates/snap/README.md) tool:
 
 ```sh
-make snap-apps     # writes page/images/landing/<app>.png for each README app link
-make snap-readmes  # writes page/images/readme/<app>.png (full page)
+make snap SNAP_ARGS="https://hieudoanm.github.io/<app>/ -o <landing-repo>/packages/landing/public/projects/<app>.png"
 ```

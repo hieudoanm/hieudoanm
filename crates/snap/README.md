@@ -41,10 +41,8 @@ From the repository root:
 
 ```sh
 cargo run -p snap --release -- https://example.com -o screenshot.png
-snap --apps   # capture every app linked in the repo README
 # or via the repo Makefile:
 make -C ../.. snap SNAP_ARGS="https://example.com -o screenshot.png"
-make -C ../.. snap-apps     # capture all apps listed in the repo README
 make -C ../.. snap-readmes  # capture all apps' GitHub READMEs (full page)
 ```
 
@@ -64,7 +62,6 @@ snap https://example.com --width 1280 --height 640
 | `--height <PX>`           | `640`                              | Viewport height                                                                |
 | `--timeout <SECS>`        | `30`                               | Max seconds to wait for page load                                              |
 | `--settle <MS>`           | `3000`                             | Extra delay after page load (lets animations finish)                           |
-| `--apps`                  | —                                  | Capture all apps listed in `APPS` to `page/images/landing/<app>.png`           |
 | `--readmes`               | —                                  | Capture all apps' GitHub READMEs (full page) to `page/images/readme/<app>.png` |
 | `--geckodriver <URL>`     | `http://127.0.0.1:9515`            | geckodriver address (env: `GECKODRIVER_URL`)                                   |
 | `--firefox-binary <PATH>` | auto-detect                        | Firefox binary (env: `FIREFOX_BINARY`)                                         |

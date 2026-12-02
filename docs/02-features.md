@@ -9,4 +9,4 @@
 | Shell utilities    | `scripts/shell/`   | Standalone Bash tools                    |
 | Design notes       | `notes/`           | `ai-unslop-design.md` etc.               |
 | Asset pipeline     | `assets/`          | SVG → PNG branding renders               |
-| Make targets       | `Makefile`         | `snap`, `snap-apps`, `snap-readmes`, `snap-downloads`, `snap-releases`, `snap-build` |
+| Make targets       | `Makefile`         | `snap`, `snap-readmes`, `snap-downloads`, `snap-releases`, `snap-build` |

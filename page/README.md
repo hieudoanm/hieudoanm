@@ -11,8 +11,7 @@ frameworks, no dependencies.
 | `index.html`                        | The page itself                                           |
 | `styles.scss`                       | Style source; compiles to `styles.css`                    |
 | `styles.css`                        | Generated CSS — do not edit by hand                       |
-| `scripts.js`                        | Project data (`APPS`, `CONTRIB`) + list renderer          |
-| `images/landing/`                   | Landing-page screenshots, `<app>.png` at 1280×640 (2:1)   |
+| `scripts.js`                        | Contribution data (`CONTRIB`) + list renderer          |
 | `images/readme/`                    | Full-page GitHub README captures, `<app>.png`             |
 | `favicon.*`, `apple-touch-icon.png` | Icons (generated from `assets/branding/svg/logo.svg`)     |
 | `og.png`                            | OpenGraph image (copy of `assets/branding/images/og.png`) |
@@ -22,17 +21,18 @@ frameworks, no dependencies.
 
 ## Screenshot pipeline
 
-Images in `images/landing/` are captured from
-`https://hieudoanm.github.io/<app>/` with the [`snap`](../crates/snap/README.md)
+The page lists only Open Contributions, Mini-Apps, and a link to the project
+catalog at `https://hieudoanm.github.io/projects/` (maintained in
+`hieudoanm.github.io/packages/landing`, including its card screenshots).
+
+Bulk captures into `page/images/` use the [`snap`](../crates/snap/README.md)
 tool:
 
 ```sh
-make snap-apps     # captures every app in snap's APPS list -> page/images/landing/
 make snap-readmes  # captures every app's GitHub README -> page/images/readme/
+make snap-downloads  # captures every app's /downloads/ page -> page/images/downloads/
+make snap-releases   # captures every app's GitHub Releases page -> page/images/releases/
 ```
-
-When adding a project, add its entry to `APPS` in `scripts.js`, add the app name
-to `APPS` in `crates/snap/src/main.rs`, and re-run `make snap-apps`.
 
 ## Design rules
 

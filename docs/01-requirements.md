@@ -5,7 +5,7 @@
 - **FR-1** `README.md` renders as the GitHub profile with project links.
 - **FR-2** `page/` serves a static site on GitHub Pages — plain
   HTML/CSS, optional vanilla `page/scripts.js`, relative paths only.
-- **FR-3** `make snap` / `snap-apps` / `snap-readmes` / `snap-downloads` /
+- **FR-3** `make snap` / `snap-readmes` / `snap-downloads` /
   `snap-releases` capture 1280×640 screenshots via Firefox + geckodriver
   into `page/images/`.
 - **FR-4** `crates/snap` — screenshot CLI; `crates/harness` — MCP client +

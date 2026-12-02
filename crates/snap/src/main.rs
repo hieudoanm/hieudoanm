@@ -21,10 +21,6 @@ struct Args {
     #[arg(value_name = "URL")]
     url: Option<String>,
 
-    /// Capture every app listed in APPS (from the repo README) to page/images/landing/<app>.png
-    #[arg(long)]
-    apps: bool,
-
     /// Capture every app's GitHub README (blob/master/README.md) as a
     /// full-page screenshot to page/images/readme/<app>.png
     #[arg(long)]
@@ -292,41 +288,6 @@ async fn find_element(driver: &WebDriver, selector: &str) -> WebDriverResult<Web
     driver.find(By::Css(selector)).await
 }
 
-/// Capture every app in APPS to page/images/landing/<app>.png, reusing one browser
-/// session. Per-app failures are logged and reported at the end.
-async fn run_apps(args: &Args) -> Result<()> {
-    let dir = images_subdir("landing");
-    info!("Capturing {} apps to {}", APPS.len(), dir.display());
-
-    let driver = connect(args).await?;
-    let mut failures = 0usize;
-
-    for app in APPS {
-        let url = format!("{APPS_BASE}/{app}/");
-        let output = dir.join(format!("{app}.png"));
-        let result = async {
-            navigate(&driver, args, &url).await?;
-            capture(&driver, &output).await
-        }
-        .await;
-
-        match result {
-            Ok(()) => info!("Done: {}", output.display()),
-            Err(e) => {
-                failures += 1;
-                warn!("failed to capture {url}: {e:#}");
-            }
-        }
-    }
-
-    close(driver).await;
-
-    if failures > 0 {
-        anyhow::bail!("{failures}/{} app screenshots failed", APPS.len());
-    }
-    Ok(())
-}
-
 /// Capture every app's GitHub README page (full page) to
 /// page/images/<app>.png, reusing one browser session.
 async fn run_readmes(args: &Args) -> Result<()> {
@@ -447,10 +408,6 @@ async fn main() -> Result<()> {
 
     let args = Args::parse();
 
-    if args.apps {
-        return run_apps(&args).await;
-    }
-
     if args.readmes {
         return run_readmes(&args).await;
     }
@@ -466,7 +423,7 @@ async fn main() -> Result<()> {
     let url = args
         .url
         .as_deref()
-        .context("a URL is required (or use --apps to capture all listed apps)")?;
+        .context("a URL is required (or use --readmes/--releases/--downloads for bulk captures)")?;
     let output = args
         .output
         .as_deref()

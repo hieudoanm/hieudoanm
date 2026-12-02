@@ -16,7 +16,7 @@ hieudoanm/
 ├── scripts/shell/       # standalone Bash utilities
 ├── assets/              # branding svg/png + svg-to-png.sh
 ├── notes/               # design rules (ai-unslop-design.md)
-└── Makefile             # snap, snap-apps, snap-readmes, snap-downloads,
+└── Makefile             # snap, snap-readmes, snap-downloads,
                          # snap-releases, snap-build
 ```
 

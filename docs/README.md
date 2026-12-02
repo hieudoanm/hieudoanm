@@ -56,12 +56,14 @@ See [`01-requirements.md`](01-requirements.md).
 ### Journey A — View the profile
 
 1. Visit `github.com/hieudoanm` → README renders.
-2. Visit `hieudoanm.github.io` → `page/` site with project screenshots.
+2. Visit `hieudoanm.github.io` → `page/` site linking to the `/projects`
+   catalog (maintained in `hieudoanm.github.io/packages/landing`).
 
 ### Journey B — Regenerate screenshots
 
-1. `make snap-apps` → Firefox screenshots of all README apps into
-   `page/images/landing/`.
+1. `make snap SNAP_ARGS="<url> -o shot.png"` → one-off Firefox capture;
+   `make snap-readmes` / `snap-downloads` / `snap-releases` → bulk captures
+   into `page/images/`.
 
 ## 6. Application surface
 
