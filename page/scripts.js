@@ -53,6 +53,14 @@
       repo: 'https://github.com/hieudoanm/fdr',
     },
     {
+      slug: 'free.tokens',
+      title: 'Free.tokens',
+      imgAlt: 'Free.tokens screenshot',
+      desc: 'Local OpenAI-compatible proxy for free-tier LLM providers — one localhost /v1 endpoint with failover routing.',
+      url: 'https://github.com/hieudoanm/free.tokens',
+      repo: 'https://github.com/hieudoanm/free.tokens',
+    },
+    {
       slug: 'markers',
       title: 'Markers',
       imgAlt: 'Markers screenshot',
@@ -109,17 +117,17 @@
       url: 'https://hieudoanm.github.io/vectors/',
       repo: 'https://github.com/hieudoanm/vectors',
     },
-    {
-      slug: 'free.tokens',
-      title: 'Free.tokens',
-      imgAlt: 'Free.tokens screenshot',
-      desc: 'Local OpenAI-compatible proxy for free-tier LLM providers — one localhost /v1 endpoint with failover routing.',
-      url: 'https://github.com/hieudoanm/free.tokens',
-      repo: 'https://github.com/hieudoanm/free.tokens',
-    },
   ];
 
   var SHOWCASE = [
+    {
+      slug: 'brain.three.js',
+      title: 'Brain.Three.js',
+      imgAlt: 'Brain.Three.js screenshot',
+      desc: 'Interactive 3D brain — GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders.',
+      url: 'https://hieudoanm.github.io/brain.three.js/',
+      repo: 'https://github.com/hieudoanm/brain.three.js',
+    },
     {
       slug: 'design.system.design',
       title: 'Design (System) Design',
@@ -127,22 +135,6 @@
       desc: 'A design system monorepo for consistent, accessible UI components.',
       url: 'https://hieudoanm.github.io/design.system.design/',
       repo: 'https://github.com/hieudoanm/design.system.design',
-    },
-    {
-      slug: 'fr55',
-      title: 'Forerunner 55',
-      imgAlt: 'Forerunner 55 screenshot',
-      desc: 'Connect IQ watch faces for the Garmin Forerunner 55.',
-      url: 'https://hieudoanm.github.io/fr55/',
-      repo: 'https://github.com/hieudoanm/fr55',
-    },
-    {
-      slug: 'neo.bank',
-      title: 'NEO Bank',
-      imgAlt: 'NEO Bank screenshot',
-      desc: 'Full-stack banking demo: Go microservices, Cassandra, Kafka, React.',
-      url: 'https://hieudoanm.github.io/neo.bank/',
-      repo: 'https://github.com/hieudoanm/neo.bank',
     },
     {
       slug: 'disco',
@@ -153,6 +145,14 @@
       repo: 'https://github.com/hieudoanm/disco',
     },
     {
+      slug: 'fr55',
+      title: 'Forerunner 55',
+      imgAlt: 'Forerunner 55 screenshot',
+      desc: 'Connect IQ watch faces for the Garmin Forerunner 55.',
+      url: 'https://hieudoanm.github.io/fr55/',
+      repo: 'https://github.com/hieudoanm/fr55',
+    },
+    {
       slug: 'macron',
       title: 'Macron',
       imgAlt: 'Macron word-relationship graph screenshot',
@@ -161,16 +161,24 @@
       repo: 'https://github.com/hieudoanm/macron',
     },
     {
-      slug: 'brain.three.js',
-      title: 'Brain.Three.js',
-      imgAlt: 'Brain.Three.js screenshot',
-      desc: 'Interactive 3D brain — GLB mesh exploded into ~10k GPU-instanced particles with custom GLSL shaders.',
-      url: 'https://hieudoanm.github.io/brain.three.js/',
-      repo: 'https://github.com/hieudoanm/brain.three.js',
+      slug: 'neo.bank',
+      title: 'NEO Bank',
+      imgAlt: 'NEO Bank screenshot',
+      desc: 'Full-stack banking demo: Go microservices, Cassandra, Kafka, React.',
+      url: 'https://hieudoanm.github.io/neo.bank/',
+      repo: 'https://github.com/hieudoanm/neo.bank',
     },
   ];
 
   var DS = [
+    {
+      slug: 'linguae',
+      title: 'Linguae',
+      imgAlt: 'Linguae screenshot',
+      desc: 'Detect the language of text with a local character-level model.',
+      url: 'https://hieudoanm.github.io/linguae/',
+      repo: 'https://github.com/hieudoanm/linguae',
+    },
     {
       slug: 'mars',
       title: 'Mars',
@@ -178,14 +186,6 @@
       desc: 'Interactive computing platform in Rust — notebooks, six language runtimes, and a machine-learning studio.',
       url: 'https://hieudoanm.github.io/mars/',
       repo: 'https://github.com/hieudoanm/mars',
-    },
-    {
-      slug: 'soccers',
-      title: 'Soccers',
-      imgAlt: 'Soccers screenshot',
-      desc: 'Historical football data platform — 300k matches and event-level stats in SQLite via Prisma 8.',
-      url: 'https://hieudoanm.github.io/soccers/',
-      repo: 'https://github.com/hieudoanm/soccers',
     },
     {
       slug: 'neuro.imagers',
@@ -196,16 +196,24 @@
       repo: 'https://github.com/hieudoanm/neuro.imagers',
     },
     {
-      slug: 'linguae',
-      title: 'Linguae',
-      imgAlt: 'Linguae screenshot',
-      desc: 'Detect the language of text with a local character-level model.',
-      url: 'https://hieudoanm.github.io/linguae/',
-      repo: 'https://github.com/hieudoanm/linguae',
+      slug: 'soccers',
+      title: 'Soccers',
+      imgAlt: 'Soccers screenshot',
+      desc: 'Historical football data platform — 300k matches and event-level stats in SQLite via Prisma 8.',
+      url: 'https://hieudoanm.github.io/soccers/',
+      repo: 'https://github.com/hieudoanm/soccers',
     },
   ];
 
   var COMPANION = [
+    {
+      slug: 'chess.com',
+      title: 'Chess.com',
+      imgAlt: 'Chess.com screenshot',
+      desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
+      url: 'https://hieudoanm.github.io/chess.com/',
+      repo: 'https://github.com/hieudoanm/chess.com',
+    },
     {
       slug: 'claude.ai',
       title: 'Claude.ai',
@@ -215,12 +223,12 @@
       repo: 'https://github.com/hieudoanm/claude.ai',
     },
     {
-      slug: 'chess.com',
-      title: 'Chess.com',
-      imgAlt: 'Chess.com screenshot',
-      desc: 'Personal chess hub — live stats mini-apps plus Chess Unlocked, a browser extension that unlocks Chess.com premium features via Lichess.',
-      url: 'https://hieudoanm.github.io/chess.com/',
-      repo: 'https://github.com/hieudoanm/chess.com',
+      slug: 'github.com',
+      title: 'GitHub Companion',
+      imgAlt: 'GitHub Companion screenshot',
+      desc: 'Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds.',
+      url: 'https://hieudoanm.github.io/github.com/',
+      repo: 'https://github.com/hieudoanm/github.com',
     },
     {
       slug: 'hacker.news',
@@ -237,14 +245,6 @@
       desc: 'Instagram media downloader — browser extension that saves post images, carousels, and videos in full resolution via the right-click menu.',
       url: 'https://hieudoanm.github.io/instagram.com/',
       repo: 'https://github.com/hieudoanm/instagram.com',
-    },
-    {
-      slug: 'github.com',
-      title: 'GitHub Companion',
-      imgAlt: 'GitHub Companion screenshot',
-      desc: 'Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds.',
-      url: 'https://hieudoanm.github.io/github.com/',
-      repo: 'https://github.com/hieudoanm/github.com',
     },
     {
       slug: 'youtube.com',
