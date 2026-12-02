@@ -88,8 +88,8 @@ const HomePage: FC = () => (
       <h1 className="text-2xl font-bold">Hieu Doan</h1>
       <p className="text-base-content/60 -mt-2 text-sm">@hieudoanm</p>
       <p className="text-base-content/70 text-center text-sm">
-        Engineer building small tools and personal projects. Find me around the
-        internet.
+        I build software to solve my problems, satisfy my curiosity, and,
+        most importantly, for fun.
       </p>
     </div>
 
