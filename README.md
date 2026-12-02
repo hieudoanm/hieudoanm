@@ -81,27 +81,33 @@ Buy me a Coffee on [Ko-fi][kofi].
 2. 🍜 [Food & Drink][fdr] · [Repository][fdr.repo] — A small, fast food-picker app: spin a country wheel or dish reel, browse menus, or follow Sheldon's weekly schedule
 3. ⌚ [Forerunner 55][fr55] · [Repository][fr55.repo] — Connect IQ watchfaces for the Garmin Forerunner 55 (240×240 MIP)
 4. 🏦 [NEO Bank][neo.bank] · [Repository][neo.bank.repo] — A full-stack banking demo: Go microservices, Cassandra, Kafka sagas, and a React frontend — with a static landing page on GitHub Pages
+5. 🦜 [Disco][disco] · [Repository][disco.repo] — Duolingo-style language learning: vocabulary, dictionary, sign-language recognition, and an ear-training music game — Next.js + Tauri
+6. 🔤 [Macron][macron] · [Repository][macron.repo] — WordsAPI → linked markdown knowledge base and an interactive word-relationship graph published on GitHub Pages
 
 [design.system.design]: https://hieudoanm.github.io/design.system.design/
 [fdr]: https://hieudoanm.github.io/fdr/
 [fr55]: https://hieudoanm.github.io/fr55/
 [neo.bank]: https://hieudoanm.github.io/neo.bank/
 [soccers]: https://hieudoanm.github.io/soccers/
+[disco]: https://github.com/hieudoanm/disco
+[macron]: https://hieudoanm.github.io/macron/
 
 [design.system.design.repo]: https://github.com/hieudoanm/design.system.design/
 [fdr.repo]: https://github.com/hieudoanm/fdr/
 [fr55.repo]: https://github.com/hieudoanm/fr55/
 [neo.bank.repo]: https://github.com/hieudoanm/neo.bank/
 [soccers.repo]: https://github.com/hieudoanm/soccers
+[disco.repo]: https://github.com/hieudoanm/disco
+[macron.repo]: https://github.com/hieudoanm/macron
 
 ## Companion Apps
 
 1. 🤖 [Claude.ai][claude.ai] · [Repository][claude.ai.repo] — Claude usage tracker: a browser extension showing 5-hour session and weekly plan limits on claude.ai
 2. ♟️ [Chess.com][chess.com] · [Repository][chess.com.repo] — Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess
 3. 📰 [Hacker News][hacker.news] · [Repository][hacker.news.repo] — Hacker News companion: browser extension for login/reset pages, a top-posts site, and Tauri mobile apps
-4. 📸 [Instagram][instagram.com] · [Repository][instagram.com.repo] — Instagram image downloader: a browser extension that saves post and carousel images in full resolution via the right-click menu
+4. 📸 [Instagram][instagram.com] · [Repository][instagram.com.repo] — Instagram media downloader: a browser extension that saves post images, carousels, and videos in full resolution via the right-click menu
 5. 🐙 [GitHub Companion][github.com] · [Repository][github.com.repo] — Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds
-6. ▶️ [YouTube][youtube.com] · [Repository][youtube.com.repo] — YouTube usage tracker: a browser extension showing session and weekly plan limits on youtube.com
+6. ▶️ [YouTube][youtube.com] · [Repository][youtube.com.repo] — YouTube companion: a browser extension that hides Shorts everywhere and adds watch-page quick actions (Not interested, Save to Watch Later)
 
 [claude.ai]: https://hieudoanm.github.io/claude.ai/
 [chess.com]: https://hieudoanm.github.io/chess.com/

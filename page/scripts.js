@@ -144,6 +144,22 @@
       url: 'https://hieudoanm.github.io/neo.bank/',
       repo: 'https://github.com/hieudoanm/neo.bank',
     },
+    {
+      slug: 'disco',
+      title: 'Disco',
+      imgAlt: 'Disco screenshot',
+      desc: 'Duolingo-style language learning — vocabulary, sign language, and ear-training games.',
+      url: 'https://github.com/hieudoanm/disco',
+      repo: 'https://github.com/hieudoanm/disco',
+    },
+    {
+      slug: 'macron',
+      title: 'Macron',
+      imgAlt: 'Macron word-relationship graph screenshot',
+      desc: 'WordsAPI → markdown knowledge base and interactive word-relationship graph.',
+      url: 'https://hieudoanm.github.io/macron/',
+      repo: 'https://github.com/hieudoanm/macron',
+    },
   ];
 
   var DS = [
@@ -210,7 +226,7 @@
       slug: 'instagram.com',
       title: 'Instagram',
       imgAlt: 'Instagram screenshot',
-      desc: 'Instagram image downloader — browser extension that saves post and carousel images in full resolution via the right-click menu.',
+      desc: 'Instagram media downloader — browser extension that saves post images, carousels, and videos in full resolution via the right-click menu.',
       url: 'https://hieudoanm.github.io/instagram.com/',
       repo: 'https://github.com/hieudoanm/instagram.com',
     },
@@ -226,7 +242,7 @@
       slug: 'youtube.com',
       title: 'YouTube',
       imgAlt: 'YouTube screenshot',
-      desc: 'YouTube usage tracker — browser extension showing session and weekly plan limits on youtube.com.',
+      desc: 'YouTube companion — browser extension that hides Shorts everywhere and adds watch-page quick actions (Not interested, Save to Watch Later).',
       url: 'https://hieudoanm.github.io/youtube.com/',
       repo: 'https://github.com/hieudoanm/youtube.com',
     },

@@ -98,6 +98,7 @@ const APPS: &[&str] = &[
     "hacker.news",
     "instagram.com",
     "linguae",
+    "macron",
     "mars",
     "markers",
     "monkey",
@@ -109,6 +110,7 @@ const APPS: &[&str] = &[
     "tracers",
     "transcribers",
     "vectors",
+    "youtube.com",
 ];
 
 /// page/images/<subdir> directory in the repo (created if missing).
