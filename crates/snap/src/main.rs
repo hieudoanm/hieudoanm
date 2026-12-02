@@ -94,6 +94,7 @@ const APPS: &[&str] = &[
     "design.system.design",
     "fdr",
     "fr55",
+    "github.com",
     "hacker.news",
     "instagram.com",
     "linguae",

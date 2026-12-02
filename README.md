@@ -39,6 +39,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 10. 🔍 [Tracers][tracers] · [Repository][tracers.repo] — A high-performance, multi-language code intelligence and graph analysis tool
 11. 🎙️ [Transcribers][transcribers] · [Repository][transcribers.repo] — Extract transcripts from video and audio files locally with ffmpeg and whisper.cpp
 12. 🖼️ [Vectors][vectors] · [Repository][vectors.repo] — Turn PNG and JPEG images into clean SVG paths — and rasterize SVG back to PNG at any size — entirely offline
+13. 🔑 [Free.tokens][free.tokens] · [Repository][free.tokens.repo] — Local OpenAI-compatible proxy for free-tier LLM providers — aggregate free models behind one localhost /v1 endpoint with failover routing
 
 [api]: https://hieudoanm.github.io/api/
 [backers]: https://hieudoanm.github.io/backers/
@@ -55,6 +56,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 [tracers]: https://hieudoanm.github.io/tracers/
 [transcribers]: https://hieudoanm.github.io/transcribers/
 [vectors]: https://hieudoanm.github.io/vectors/
+[free.tokens]: https://github.com/hieudoanm/free.tokens
 
 [api.repo]: https://github.com/hieudoanm/api
 [backers.repo]: https://github.com/hieudoanm/backers
@@ -71,6 +73,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 [tracers.repo]: https://github.com/hieudoanm/tracers
 [transcribers.repo]: https://github.com/hieudoanm/transcribers
 [vectors.repo]: https://github.com/hieudoanm/vectors/
+[free.tokens.repo]: https://github.com/hieudoanm/free.tokens
 
 ## Showcase
 
@@ -97,16 +100,22 @@ Buy me a Coffee on [Ko-fi][kofi].
 2. ♟️ [Chess.com][chess.com] · [Repository][chess.com.repo] — Personal chess hub: live stats mini-apps built on the public chess.com API, plus Chess Unlocked — a browser extension that unlocks Chess.com premium features via Lichess
 3. 📰 [Hacker News][hacker.news] · [Repository][hacker.news.repo] — Hacker News companion: browser extension for login/reset pages, a top-posts site, and Tauri mobile apps
 4. 📸 [Instagram][instagram.com] · [Repository][instagram.com.repo] — Instagram image downloader: a browser extension that saves post and carousel images in full resolution via the right-click menu
+5. 🐙 [GitHub Companion][github.com] · [Repository][github.com.repo] — Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds
+6. ▶️ [YouTube][youtube.com] · [Repository][youtube.com.repo] — YouTube usage tracker: a browser extension showing session and weekly plan limits on youtube.com
 
 [claude.ai]: https://hieudoanm.github.io/claude.ai/
 [chess.com]: https://hieudoanm.github.io/chess.com/
 [hacker.news]: https://hieudoanm.github.io/hacker.news/
 [instagram.com]: https://hieudoanm.github.io/instagram.com/
+[github.com]: https://hieudoanm.github.io/github.com/
+[youtube.com]: https://hieudoanm.github.io/youtube.com/
 
 [claude.ai.repo]: https://github.com/hieudoanm/claude.ai
 [chess.com.repo]: https://github.com/hieudoanm/chess.com
 [hacker.news.repo]: https://github.com/hieudoanm/hacker.news
 [instagram.com.repo]: https://github.com/hieudoanm/instagram.com
+[github.com.repo]: https://github.com/hieudoanm/github.com
+[youtube.com.repo]: https://github.com/hieudoanm/youtube.com
 
 ## Open Contribution
 

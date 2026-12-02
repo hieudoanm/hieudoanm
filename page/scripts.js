@@ -109,6 +109,14 @@
       url: 'https://hieudoanm.github.io/vectors/',
       repo: 'https://github.com/hieudoanm/vectors',
     },
+    {
+      slug: 'free.tokens',
+      title: 'Free.tokens',
+      imgAlt: 'Free.tokens screenshot',
+      desc: 'Local OpenAI-compatible proxy for free-tier LLM providers — one localhost /v1 endpoint with failover routing.',
+      url: 'https://github.com/hieudoanm/free.tokens',
+      repo: 'https://github.com/hieudoanm/free.tokens',
+    },
   ];
 
   var SHOWCASE = [
@@ -205,6 +213,22 @@
       desc: 'Instagram image downloader — browser extension that saves post and carousel images in full resolution via the right-click menu.',
       url: 'https://hieudoanm.github.io/instagram.com/',
       repo: 'https://github.com/hieudoanm/instagram.com',
+    },
+    {
+      slug: 'github.com',
+      title: 'GitHub Companion',
+      imgAlt: 'GitHub Companion screenshot',
+      desc: 'Browser extension that opens GitHub links in a new tab automatically — MV2 + MV3 builds.',
+      url: 'https://hieudoanm.github.io/github.com/',
+      repo: 'https://github.com/hieudoanm/github.com',
+    },
+    {
+      slug: 'youtube.com',
+      title: 'YouTube',
+      imgAlt: 'YouTube screenshot',
+      desc: 'YouTube usage tracker — browser extension showing session and weekly plan limits on youtube.com.',
+      url: 'https://hieudoanm.github.io/youtube.com/',
+      repo: 'https://github.com/hieudoanm/youtube.com',
     },
   ];
 
