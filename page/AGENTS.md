@@ -2,12 +2,10 @@
 
 Conventions for the static landing page in this directory.
 
-## What it is
-
-A dependency-free single-page site listing Hieu Doan's projects. Deployed to
+Dependency-free single-page site listing Hieu Doan's projects. Deployed to
 GitHub Pages by `.github/workflows/ci.yaml` (uploads `page/` verbatim).
 
-## Layout
+## Structure
 
 | Path                                                              | Purpose                                                          |
 | ----------------------------------------------------------------- | ---------------------------------------------------------------- |
@@ -22,7 +20,7 @@ GitHub Pages by `.github/workflows/ci.yaml` (uploads `page/` verbatim).
 | `favicon.*`, `apple-touch-icon.png`, `og.png`, `site.webmanifest` | Brand/metadata assets                                            |
 | `robots.txt`, `humans.txt`, `.well-known/security.txt`            | Crawler/credit/security metadata                                 |
 
-## Rules
+## Conventions
 
 - **No runtime build step, no frameworks, no dependencies.** `styles.scss`
   compiles to `styles.css` via `pnpm build:css` (sass is a dev-only tool); edit
@@ -44,7 +42,7 @@ GitHub Pages by `.github/workflows/ci.yaml` (uploads `page/` verbatim).
   screenshots, purposeful spacing, no filler.
 - External links use `target="_blank" rel="noopener noreferrer"`.
 
-## Verify
+## Validation
 
 ```sh
 python3 -m http.server 8000   # from the repo root

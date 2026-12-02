@@ -2,7 +2,7 @@
 
 Conventions and commands for working in this repository.
 
-## Layout
+## Structure
 
 - `README.md` — GitHub profile README (the repo is the `hieudoanm` profile repo content)
 - `page/` — static landing page (plain HTML/CSS, no build step); deployed to GitHub Pages
@@ -34,7 +34,7 @@ Regenerate branding PNGs: `./assets/branding/svg-to-png.sh assets/branding`
 Rust crates live in the `crates/` Cargo workspace — build with
 `cargo build -p snap` / `cargo build -p harness` from the repo root.
 
-## Rules
+## Conventions
 
 - `page/` must stay dependency-free: no frameworks, no JS build, relative
   paths only (must work over `file://` and GitHub Pages). A small vanilla
@@ -44,3 +44,9 @@ Rust crates live in the `crates/` Cargo workspace — build with
 - Follow `notes/ai-unslop-design.md` for anything user-facing.
 - `security.txt` expiry (`page/.well-known/security.txt`) must be bumped
   yearly.
+
+## Validation
+
+Serve `page/` (`python3 -m http.server 8000` from repo root) and click through
+both views and the accordions; `cargo build -p snap` / `-p harness` for crate
+changes.
