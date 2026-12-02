@@ -2,11 +2,11 @@
 
 ![OpenGraph](./assets/branding/svg/og.svg)
 
-[![CI](https://github.com/hieudoanm/hieudoanm/actions/workflows/ci.yaml/badge.svg)](https://github.com/hieudoanm/hieudoanm/actions/workflows/ci.yaml)
-
 I'm a **software engineer** by background, fascinated by the intersection of **technology, science, and creativity**. That curiosity has led me to pursue an MSc in Cognitive Neuroimaging and Data Science (Computational Neuroscience) at the University of Birmingham, where I'm exploring how **data and computational methods** can help us better understand the **human brain**.
 
 Beyond academia, I enjoy **building tools** that make everyday life a little better. I'm particularly interested in **data science and machine learning with Rust**, exploring how to turn computational ideas into practical, well-engineered software. My interest in **graphic design and vector art** brings another dimension to this process: finding simple, thoughtful ways to turn ideas into something tangible.
+
+All public projects — data science, applications, showcase, and companion apps — are catalogued on the [projects page][projects].
 
 Find me at [Resume][resume] · [LinkedIn][linkedin] · [Twitter][twitter]
 
@@ -19,12 +19,6 @@ Buy me a Coffee on [Ko-fi][kofi].
 [linkedin]: https://www.linkedin.com/in/hieudoanm/
 [twitter]: https://x.com/hieudoanm
 [kofi]: https://ko-fi.com/hieudoan
-
-## Projects
-
-All public projects — data science, applications, showcase, and companion
-apps — are catalogued on the [projects page][projects].
-
 [projects]: https://hieudoanm.github.io/projects/
 
 ## Open Contribution

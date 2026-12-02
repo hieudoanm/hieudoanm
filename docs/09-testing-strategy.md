@@ -1,9 +1,8 @@
 # 09 — Testing Strategy
 
-- **Rust** — `cargo build -p harness`; `cargo test` where tests exist.
-- **CI** — `.github/workflows/ci.yaml` runs `cargo fmt --check`,
-  `cargo clippy -D warnings`, `cargo test` on push/PR to `master`.
+- **Rust** — none in this repo; `cargo` checks run in `omni`.
+- **CI** — minimal; heavy checks live in the sibling repos.
 - **Shell scripts** — run standalone; keep them self-contained.
 - **Site** — verified in `hieudoanm.github.io` (`tsc`, `lint`, `build`,
   Playwright e2e for `/`).
-- **Acceptance:** `cargo build` clean for crates; README links resolve.
+- **Acceptance:** README links resolve; `bash -n` clean on shell scripts.

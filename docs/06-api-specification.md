@@ -3,15 +3,14 @@
 ## Makefile contract
 
 ```bash
-make crates-build     # cargo build --workspace
-make harness-build    # cargo build --release -p harness
-make harness-run      # cargo run -p harness -- <args>
+make push    # git add -A + amend + force-push
 ```
 
-## Crates
+## Crates (in `omni`)
 
+- `omni-cli` — the shipped `omni` CLI.
 - `harness` — MCP client + LLM agent loop; `hieudoanm-tools` toolbox
-  commands under `src/tools/`.
+  commands under `src/tools/`. Build/test via `cargo` in `omni`.
 
 ## Site scripts (hieudoanm.github.io)
 

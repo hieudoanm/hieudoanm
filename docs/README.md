@@ -17,7 +17,7 @@ Delivery roadmap
 | 03  | [`03-user-stories.md`](03-user-stories.md)               | User goals and acceptance scenarios                          |
 | 04  | [`04-architecture.md`](04-architecture.md)               | Repo layout, crate boundaries                                |
 | 05  | [`05-data-model.md`](05-data-model.md)                   | Content/assets model                                         |
-| 06  | [`06-api-specification.md`](06-api-specification.md)     | CLI surfaces (harness), Makefile contract                    |
+| 06  | [`06-api-specification.md`](06-api-specification.md)     | CLI surfaces, Makefile contract                              |
 | 07  | [`07-ui-ux-design.md`](07-ui-ux-design.md)               | Design rules for user-facing surfaces                        |
 | 08  | [`08-tech-stack.md`](08-tech-stack.md)                   | Allowed technologies and dependency policy                   |
 | 09  | [`09-testing-strategy.md`](09-testing-strategy.md)       | Test layers, fixtures, acceptance criteria                   |
@@ -40,13 +40,13 @@ notes, shell utilities, and Rust tooling that maintain it. The personal site
 | ---------- | ----------------------------- | ---------------------------------- |
 | Visitor    | See projects + profile        | README + `hieudoanm.github.io` site |
 | Maintainer | Regenerate branding/screenshots | `svg-to-png.sh`, `query-landing.py` |
-| Agent      | Run LLM tooling               | `harness` crate                    |
+| Agent      | Run LLM tooling               | `harness` crate (now in `omni`)   |
 
 ## 3. Scope and priorities
 
 - **P0** — Profile README rendered by GitHub.
-- **P1** — `harness` crate, `scripts/shell/` utilities, `notes/` rules,
-  `assets/` branding pipeline.
+- **P1** — `packages/landing` linktree, `scripts/shell/` utilities,
+  `notes/` rules, `assets/` branding pipeline.
 
 ## 4. Functional requirements
 
@@ -73,8 +73,8 @@ See [`01-requirements.md`](01-requirements.md).
 | Surface          | Purpose                                        |
 | ---------------- | ---------------------------------------------- |
 | `README.md`      | GitHub profile README (the repo IS the profile)|
-| `crates/harness` | MCP client + LLM agent loop; `hieudoanm-tools` toolbox |
 | `scripts/shell/` | Standalone Bash utilities                      |
+| `packages/landing` | Next.js linktree → GitHub Pages             |
 | `notes/`         | Design rules (e.g. `ai-unslop-design.md`)      |
 | `assets/`        | Branding + `svg-to-png.sh`                     |
 | `docs/`          | This specification set                         |
@@ -85,8 +85,9 @@ See [`04-architecture.md`](04-architecture.md) and [`architecture.md`](architect
 
 ## 8. Current implementation status
 
-Profile live; site deployed from `hieudoanm.github.io`; `harness` builds via
-cargo; CI runs fmt/clippy/tests on `master`.
+Profile live; personal site deployed from `hieudoanm.github.io`; the
+linktree deploys from `packages/landing` via GitHub Pages; CI runs landing
+checks on `master`. The `harness` crate moved to the `omni` repo.
 
 ## 9. Non-functional requirements
 

@@ -21,10 +21,8 @@ PATH (auto-started).
 
 ## Rust crates
 
-```bash
-cargo build -p harness
-cargo test            # workspace tests where present
-```
+None in this repo — `harness`/`omni-cli` live in `omni/crates/`; run
+`cargo build -p harness` / `cargo test` there.
 
 ## Checks
 
