@@ -1,11 +1,11 @@
 @import 'tailwindcss';
 
 @plugin 'daisyui' {
-  themes: hieudoanm hieudoanm-dark --default;
+  themes: hieudoanm-dark --default, hieudoanm-light;
 }
 
 @plugin 'daisyui/theme' {
-  name: 'hieudoanm';
+  name: 'hieudoanm-light';
   default: false;
   prefersdark: false;
   color-scheme: 'light';
@@ -42,20 +42,20 @@
 @plugin 'daisyui/theme' {
   name: 'hieudoanm-dark';
   default: true;
-  prefersdark: false;
+  prefersdark: true;
   color-scheme: 'dark';
-  --color-base-100: #0b1020;
-  --color-base-200: #111a33;
-  --color-base-300: #1e2a4a;
-  --color-base-content: #e6ecf7;
+  --color-base-100: #121212;
+  --color-base-200: #181818;
+  --color-base-300: #282828;
+  --color-base-content: #ffffff;
   --color-primary: #818cf8;
   --color-primary-content: #0b1020;
   --color-secondary: #6366f1;
   --color-secondary-content: #ffffff;
   --color-accent: #22d3ee;
   --color-accent-content: #083344;
-  --color-neutral: oklch(14% 0.005 285.823);
-  --color-neutral-content: oklch(92% 0.004 286.32);
+  --color-neutral: #535353;
+  --color-neutral-content: #ffffff;
   --color-info: oklch(74% 0.16 232.661);
   --color-info-content: oklch(29% 0.066 243.157);
   --color-success: oklch(76% 0.177 163.223);
@@ -76,7 +76,7 @@
 
 /* theme toggle icons: moon shows in light mode, sun in dark mode */
 [data-theme='hieudoanm-dark'] .theme-icon-moon,
-[data-theme='hieudoanm'] .theme-icon-sun {
+[data-theme='hieudoanm-light'] .theme-icon-sun {
   display: none;
 }
 

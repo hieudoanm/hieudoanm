@@ -4,7 +4,7 @@ import type { FC } from 'react';
 import { PiMoon, PiSun } from 'react-icons/pi';
 
 export const THEME_STORAGE_KEY = 'hieudoanm-theme';
-export const LIGHT_THEME = 'hieudoanm';
+export const LIGHT_THEME = 'hieudoanm-light';
 export const DARK_THEME = 'hieudoanm-dark';
 
 const toggleTheme = () => {
