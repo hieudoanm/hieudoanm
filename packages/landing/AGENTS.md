@@ -39,7 +39,7 @@ pnpm run typecheck
   HTML in `out/`; no server features or API routes.
 - `basePath`/`assetPrefix` are `/hieudoanm` in production builds; `next/link`
   and metadata get it automatically, raw `<img src>` paths must include it.
-- Theme is light/dark via `data-theme="hieudoanm"`/`"hieudoanm-dark"` on
+- Themes are `data-theme="hieudoanm-light"`/`"hieudoanm-dark"` on
   `<html>`; the init script in `layout.tsx` must stay in sync with
   `ThemeToggle`'s storage key (`hieudoanm-theme`) and theme names.
 - Fonts: Inter via `next/font`; mono stack for terminal/code only.
