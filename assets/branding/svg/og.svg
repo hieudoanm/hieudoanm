@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#191919" stroke-opacity=".045"/>
+      <path d="M32 0H0V32" fill="none" stroke="#E6E8ED" stroke-opacity=".045"/>
     </pattern>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FAFAF8"/>
@@ -13,13 +13,13 @@
   <rect width="1280" height="640" fill="url(#grid)"/>
 
   <!-- Header -->
-  <g font-family="Arial, Helvetica, sans-serif" fill="#191919">
+  <g font-family="Arial, Helvetica, sans-serif" fill="#E6E8ED">
     <text x="76" y="75" font-size="17" font-weight="700" letter-spacing="3">HIEU DOAN</text>
     <text x="1204" y="75" text-anchor="end" font-size="12" letter-spacing="2" fill="#777">
       N.E.D (NEUROSCIENCE · ENGINEERING · DESIGN)
     </text>
   </g>
-  <path d="M76 100H1204" stroke="#191919" stroke-opacity=".18"/>
+  <path d="M76 100H1204" stroke="#E6E8ED" stroke-opacity=".18"/>
 
   <!-- Logo on the left -->
   <g transform="translate(75 105) scale(1.12)">
@@ -44,7 +44,7 @@
         L 250 157
       "
       fill="none"
-      stroke="#191919"
+      stroke="#E6E8ED"
       stroke-width="11"
       stroke-linecap="round"
       stroke-linejoin="round"
@@ -57,7 +57,7 @@
         letter-spacing="3" fill="#999">H · D</text>
 
   <!-- Main introduction -->
-  <g font-family="Arial, Helvetica, sans-serif" fill="#191919">
+  <g font-family="Arial, Helvetica, sans-serif" fill="#E6E8ED">
     <text x="490" y="190" font-size="16" letter-spacing="3" fill="#777">
       HELLO, I'M
     </text>
@@ -80,7 +80,7 @@
   </g>
 
   <!-- Footer -->
-  <path d="M76 570H1204" stroke="#191919" stroke-opacity=".18"/>
+  <path d="M76 570H1204" stroke="#E6E8ED" stroke-opacity=".18"/>
   <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#777" letter-spacing="1.5">
     <text x="76" y="598">BUILDING THINGS · EXPLORING IDEAS</text>
     <text x="1204" y="598" text-anchor="end">CURIOUS BY NATURE.</text>
