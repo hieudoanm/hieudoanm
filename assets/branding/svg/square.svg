@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
   <defs>
     <pattern id="sqgrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#E6E8ED" stroke-opacity=".045"/>
+      <path d="M32 0H0V32" fill="none" stroke="#e6e8ed" stroke-opacity=".045"/>
     </pattern>
     <linearGradient id="sqbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1B1E26"/>
@@ -13,11 +13,11 @@
   <rect width="1080" height="1080" fill="url(#sqgrid)"/>
 
   <!-- Header -->
-  <g font-family="Arial, Helvetica, sans-serif" fill="#E6E8ED">
+  <g font-family="Arial, Helvetica, sans-serif" fill="#e6e8ed">
     <text x="72" y="76" font-size="17" font-weight="700" letter-spacing="3">HIEUDOANM</text>
-    <text x="1008" y="76" text-anchor="end" font-size="12" letter-spacing="2" fill="#7D8492">github.com/hieudoanm/hieudoanm</text>
+    <text x="1008" y="76" text-anchor="end" font-size="12" letter-spacing="2" fill="#e6e8ed">github.com/hieudoanm/hieudoanm</text>
   </g>
-  <path d="M72 100H1008" stroke="#E6E8ED" stroke-opacity=".18"/>
+  <path d="M72 100H1008" stroke="#e6e8ed" stroke-opacity=".18"/>
 
   <!-- Mark in rounded box + title, centered as a group -->
   <g transform="translate(330 215) scale(1.0)">
@@ -45,17 +45,17 @@
           L 250 157
     "
     fill="none"
-    stroke="#E6E8ED"
+    stroke="#181A20"
     stroke-width="11"
     stroke-linecap="round"
     stroke-linejoin="round"
     />
   </g>
-  <text x="540" y="780" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="700" letter-spacing="10" fill="#E6E8ED">HIEUDOANM</text>
+  <text x="540" y="780" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="700" letter-spacing="10" fill="#e6e8ed">HIEUDOANM</text>
 
   <!-- Footer -->
-  <path d="M72 940H1008" stroke="#E6E8ED" stroke-opacity=".18"/>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#7D8492" letter-spacing="1.5">
+  <path d="M72 940H1008" stroke="#e6e8ed" stroke-opacity=".18"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#e6e8ed" letter-spacing="1.5">
     <text x="72" y="978">@hieudoanm</text>
     <text x="1008" y="978" text-anchor="end">hieudoanm.github.io/hieudoanm/</text>
   </g>
