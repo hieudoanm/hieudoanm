@@ -2,8 +2,8 @@
 
 | No. | Category   | Platform         | Target 1             | Target 2                        | Target 3          |
 | --- | ---------- | ---------------- | -------------------- | ------------------------------- | ----------------- |
-| 1   | App        | CLI (x86_64)     | macOS Intel          | Linux (AppImage & Debian & RPM) | Windows           |
-| 2   | App        | CLI (ARM)        | macOS Apple Sillicon | Linux (AppImage & Debian & RPM) | Windows           |
+| 1   | App        | CLI (x86_64)     | macOS Intel          | Linux                           | Windows           |
+| 2   | App        | CLI (ARM)        | macOS Apple Sillicon | Linux                           | Windows           |
 | 3   | App        | Desktop (x86_64) | macOS Intel          | Linux (AppImage & Debian & RPM) | Windows           |
 | 4   | App        | Desktop (ARM)    | macOS Apple Sillicon | Linux (AppImage & Debian & RPM) | Windows           |
 | 5   | App        | Tablet           | iPadOS               | Android                         | -                 |
