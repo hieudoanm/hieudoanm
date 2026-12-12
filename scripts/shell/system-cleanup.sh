@@ -140,7 +140,8 @@ Categories (default: temp, logs, dev, xcode, caches):
   --temp                Temporary files
   --logs                User logs
   --dev                 Developer package-manager caches and project
-                        build artifacts (node_modules, Rust target dirs)
+                        build artifacts (node_modules, Rust target dirs,
+                        Python virtualenvs)
   --xcode               Xcode DerivedData and simulator caches (macOS)
   --caches              Generic user cache directory
   --trash               Empty the Trash (opt-in)
@@ -521,25 +522,34 @@ clean_dev() {
 clean_project_artifacts() {
     section "PROJECT BUILD ARTIFACTS"
 
-    # Scan ~ for node_modules and Rust target dirs. Hidden directories and
-    # ~/Library are pruned so app-managed node_modules are never touched.
+    # Scan ~ for node_modules, Rust target dirs, and Python virtualenvs.
+    # Hidden directories and ~/Library are pruned so app-managed
+    # node_modules are never touched; .venv itself is the one dot-dir
+    # exception so project virtualenvs are found.
     local dir parent
     while IFS= read -r dir; do
         parent="${dir%/*}"
 
-        if [[ "${dir##*/}" == "target" ]]; then
-            # Only count target dirs that belong to a Cargo project.
-            [[ -f "$parent/Cargo.toml" || -d "$dir/debug" || -d "$dir/release" ]] \
-                || continue
-            handle_target contents "$dir" "Rust target dir"
-        else
-            handle_target contents "$dir" "node_modules"
-        fi
+        case "${dir##*/}" in
+            target)
+                # Only count target dirs that belong to a Cargo project.
+                [[ -f "$parent/Cargo.toml" || -d "$dir/debug" || -d "$dir/release" ]] \
+                    || continue
+                handle_target contents "$dir" "Rust target dir"
+                ;;
+            .venv)
+                handle_target contents "$dir" "Python virtualenv"
+                ;;
+            *)
+                handle_target contents "$dir" "node_modules"
+                ;;
+        esac
     done < <(
         find "$HOME" \
-            \( -name ".*" -a -not -path "$HOME" \) -prune -o \
+            \( -name ".*" -a -not -path "$HOME" -a -not -name ".venv" \) -prune -o \
             -name Library -prune -o \
-            -type d \( -name node_modules -o -name target \) -prune -print \
+            -type d \( -name node_modules -o -name target -o -name .venv \) \
+                -prune -print \
             2>/dev/null
     )
 }
