@@ -141,7 +141,7 @@ Categories (default: temp, logs, dev, xcode, caches):
   --logs                User logs
   --dev                 Developer package-manager caches and project
                         build artifacts (node_modules, Rust target dirs,
-                        Python virtualenvs)
+                        Python virtualenvs, Turborepo caches)
   --xcode               Xcode DerivedData and simulator caches (macOS)
   --caches              Generic user cache directory
   --trash               Empty the Trash (opt-in)
@@ -522,10 +522,10 @@ clean_dev() {
 clean_project_artifacts() {
     section "PROJECT BUILD ARTIFACTS"
 
-    # Scan ~ for node_modules, Rust target dirs, and Python virtualenvs.
-    # Hidden directories and ~/Library are pruned so app-managed
-    # node_modules are never touched; .venv itself is the one dot-dir
-    # exception so project virtualenvs are found.
+    # Scan ~ for node_modules, Rust target dirs, and regenerable dot-dir
+    # caches (.venv, .turbo). Hidden directories and ~/Library are pruned
+    # so app-managed node_modules are never touched; .venv/.turbo are the
+    # dot-dir exceptions so project caches are found.
     local dir parent
     while IFS= read -r dir; do
         parent="${dir%/*}"
@@ -540,16 +540,20 @@ clean_project_artifacts() {
             .venv)
                 handle_target contents "$dir" "Python virtualenv"
                 ;;
+            .turbo)
+                handle_target contents "$dir" "Turborepo cache"
+                ;;
             *)
                 handle_target contents "$dir" "node_modules"
                 ;;
         esac
     done < <(
         find "$HOME" \
-            \( -name ".*" -a -not -path "$HOME" -a -not -name ".venv" \) -prune -o \
+            \( -name ".*" -a -not -path "$HOME" \
+                -a -not -name ".venv" -a -not -name ".turbo" \) -prune -o \
             -name Library -prune -o \
-            -type d \( -name node_modules -o -name target -o -name .venv \) \
-                -prune -print \
+            -type d \( -name node_modules -o -name target -o -name .venv \
+                -o -name .turbo \) -prune -print \
             2>/dev/null
     )
 }
