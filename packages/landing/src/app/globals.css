@@ -1,12 +1,12 @@
 @import 'tailwindcss';
 
-@plugin 'daisyui' {
-  themes: hieudoanm-dark --default, hieudoanm-light;
-}
+@plugin 'daisyui' {  themes:
+    hieudoanm-light --default,
+    hieudoanm-dark;}
 
 @plugin 'daisyui/theme' {
   name: 'hieudoanm-light';
-  default: false;
+  default: true;
   prefersdark: false;
   color-scheme: 'light';
   --color-base-100: oklch(1 0 0);
@@ -41,7 +41,7 @@
 
 @plugin 'daisyui/theme' {
   name: 'hieudoanm-dark';
-  default: true;
+  default: false;
   prefersdark: true;
   color-scheme: 'dark';
   --color-base-100: oklch(0.14 0 0);
