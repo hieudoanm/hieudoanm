@@ -4,7 +4,7 @@ import type { FC, ReactNode } from 'react';
 import ThemeToggle from '@/components/molecules/ThemeToggle';
 import './globals.css';
 
-const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('hieudoanm-theme');if(!t){t='hieudoanm-dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
+const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('hieudoanm-theme');if(!t){t='hieudoanm-light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`;
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -63,7 +63,7 @@ interface RootLayoutProps {
 const RootLayout: FC<RootLayoutProps> = ({ children }) => (
   <html
     lang="en"
-    data-theme="hieudoanm-dark"
+    data-theme="hieudoanm-light"
     suppressHydrationWarning
     className={`scroll-smooth antialiased motion-reduce:scroll-auto ${inter.className}`}
   >
