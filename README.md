@@ -23,7 +23,7 @@ Buy me a Coffee on [Ko-fi][kofi].
 
 ## Open Contribution
 
-1. 🧪 [OpenSesame][opensesame] — Contributed to the open-source experiment builder for the behavioral and neuroscience sciences ([#837][opensesame.pr.837], [#838][opensesame.pr.838], [#839][opensesame.pr.839], [#841][opensesame.pr.841], [#842][opensesame.pr.842], [#843][opensesame.pr.843])
+1. 🧪 [OpenSesame][opensesame] — Contributed to the open-source experiment builder for the behavioral and neuroscience sciences ([#837][opensesame.pr.837], [#838][opensesame.pr.838], [#839][opensesame.pr.839], [#841][opensesame.pr.841], [#842][opensesame.pr.842], [#843][opensesame.pr.843], [#847][opensesame.pr.847])
 
 [opensesame]: https://github.com/open-cogsci/OpenSesame
 [opensesame.pr.837]: https://github.com/open-cogsci/OpenSesame/pull/837
@@ -32,3 +32,4 @@ Buy me a Coffee on [Ko-fi][kofi].
 [opensesame.pr.841]: https://github.com/open-cogsci/OpenSesame/pull/841
 [opensesame.pr.842]: https://github.com/open-cogsci/OpenSesame/pull/842
 [opensesame.pr.843]: https://github.com/open-cogsci/OpenSesame/pull/843
+[opensesame.pr.847]: https://github.com/open-cogsci/OpenSesame/pull/847
