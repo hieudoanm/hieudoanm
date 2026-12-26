@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "daisyui": "5.8.3",
+    "motion": "15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -37,7 +38,7 @@
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
-  "description": "hieudoanm — personal linktree landing site",
+  "description": "hieudoanm \u2014 personal linktree landing site",
   "author": {
     "name": "hieudoanm",
     "email": "hieu.doan.professional@gmail.com",
