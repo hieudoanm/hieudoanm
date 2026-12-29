@@ -16,7 +16,7 @@ describe('page.tsx page', () => {
     expect(html.length).toBeGreaterThan(0);
     expect(html).toContain('github.com/hieudoanm');
     expect(html).toContain('ko-fi.com/hieudoan');
-    expect(html).toContain('Awake for');
+    expect(html).toContain('Screen Wake Lock');
   });
   it('orders links GitHub, Ko-fi, LinkedIn, Website, X', async () => {
     const mod = await import('../page');

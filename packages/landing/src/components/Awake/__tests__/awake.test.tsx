@@ -88,24 +88,20 @@ describe('Awake', () => {
     });
     expect(container.textContent).toMatch(/active|Active/);
 
-    // release manually
-    const releaseBtn = Array.from(container.querySelectorAll('button')).find(
-      (b) => b.textContent?.match(/Release/)
-    );
-    fireEvent.click(releaseBtn!);
+    // release manually — the badge itself is the toggle
+    const badge = container.querySelector('button');
+    fireEvent.click(badge!);
     await act(async () => {
       await flush(40);
     });
-    expect(container.textContent).toMatch(/Resume/);
+    expect(container.textContent).toMatch(/Released/);
 
     // resume
-    const resumeBtn = Array.from(container.querySelectorAll('button')).find(
-      (b) => b.textContent?.match(/Resume/)
-    );
-    fireEvent.click(resumeBtn!);
+    fireEvent.click(badge!);
     await act(async () => {
       await flush(60);
     });
+    expect(container.textContent).toMatch(/Active/);
   }, 30000);
 
   it('handles denied wake locks', async () => {

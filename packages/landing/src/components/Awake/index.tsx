@@ -83,7 +83,6 @@ export const Awake: FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const parts = elapsedParts(elapsed);
   const meta = STATUS[status];
   const dotColor =
     status === 'active'
@@ -92,59 +91,26 @@ export const Awake: FC = () => {
         ? 'bg-error'
         : 'bg-warning';
 
+  const duration = elapsedParts(elapsed)
+    .slice(0, 2)
+    .map((pt) => `${pt.value}${pt.unit[0]}`)
+    .join(' ');
+  const label = status === 'active' ? `${meta.label} ${duration}` : meta.label;
+
   return (
-    <div className="mx-auto flex w-full max-w-md flex-col gap-4">
-      <div className="rounded-box border-base-300 bg-base-200 border p-6 text-center">
-        <p className="text-base-content/50 mb-2 text-xs tracking-widest uppercase">
-          Awake for
-        </p>
-        <div className="mb-4 flex items-start justify-center gap-3">
-          {parts.map((p) => (
-            <div key={p.unit} className="flex flex-col items-center">
-              <span className="font-mono text-3xl font-bold tabular-nums">
-                {String(p.value).padStart(2, '0')}
-              </span>
-              <span className="text-base-content/50 text-[10px] tracking-wider uppercase">
-                {p.value === 1 ? p.unit.replace(/s$/, '') : p.unit}
-              </span>
-            </div>
-          ))}
-        </div>
-
-        <div className="divider my-2" />
-
-        <div className="flex items-center justify-between">
-          <span className="badge badge-lg gap-2">
-            <span className={`inline-block h-2 w-2 rounded-full ${dotColor}`} />
-            {meta.label}
-          </span>
-          <button
-            type="button"
-            className="btn btn-sm"
-            disabled={status === 'unsupported' || status === 'checking'}
-            onClick={toggle}>
-            {status === 'active' ? 'Release' : 'Resume'}
-          </button>
-        </div>
-        <p className="text-base-content/50 mt-3 text-xs">{meta.hint}</p>
-        {error && (
-          <p className="text-error mt-2 text-xs break-all" role="alert">
-            {error}
-          </p>
-        )}
-      </div>
-
-      <p className="text-base-content/50 text-xs">
-        Powered by the{' '}
-        <a
-          href="https://developer.mozilla.org/en-US/docs/Web/API/Screen_Wake_Lock_API"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="link">
-          Screen Wake Lock API
-        </a>
-        . The lock is released automatically when the tab is hidden or closed.
-      </p>
-    </div>
+    <button
+      type="button"
+      className="badge badge-lg gap-2"
+      disabled={status === 'unsupported' || status === 'checking'}
+      onClick={toggle}
+      title="Screen Wake Lock — click to release or resume">
+      <span className={`inline-block h-2 w-2 rounded-full ${dotColor}`} />
+      {label}
+      {error && (
+        <span className="text-error text-xs" role="alert">
+          {error}
+        </span>
+      )}
+    </button>
   );
 };

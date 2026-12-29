@@ -100,7 +100,7 @@ const HomePage: FC = () => (
     </nav>
 
     <section className="mt-8 w-full" aria-label="Keep screen awake">
-      <Awake />
+      <div className="flex justify-center"><Awake /></div>
     </section>
 
     <footer className="text-base-content/40 mt-10 text-xs">
