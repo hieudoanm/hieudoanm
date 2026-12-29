@@ -1,10 +1,11 @@
+import { Awake } from '@/components/Awake';
 import type { FC } from 'react';
 import {
   PiCoffee,
   PiGithubLogo,
   PiGlobe,
   PiLinkedinLogo,
-  PiXLogo
+  PiXLogo,
 } from 'react-icons/pi';
 
 const BASE = process.env.NODE_ENV === 'production' ? '/hieudoanm' : '';
@@ -20,35 +21,35 @@ interface Link {
 
 const LINKS: Link[] = [
   {
-    label: 'LinkedIn',
-    handle: 'in/hieudoanm',
-    href: 'https://www.linkedin.com/in/hieudoanm/',
-    icon: PiLinkedinLogo
-  },
-  {
-    label: 'X / Twitter',
+    label: 'GitHub',
     handle: '@hieudoanm',
-    href: 'https://x.com/hieudoanm',
-    icon: PiXLogo
+    href: 'https://github.com/hieudoanm',
+    icon: PiGithubLogo,
   },
   {
     label: 'Ko-fi',
     handle: 'hieudoan',
     href: 'https://ko-fi.com/hieudoan',
-    icon: PiCoffee
+    icon: PiCoffee,
   },
   {
-    label: 'GitHub',
-    handle: '@hieudoanm',
-    href: 'https://github.com/hieudoanm',
-    icon: PiGithubLogo
+    label: 'LinkedIn',
+    handle: 'in/hieudoanm',
+    href: 'https://www.linkedin.com/in/hieudoanm/',
+    icon: PiLinkedinLogo,
   },
   {
     label: 'Website',
     handle: 'hieudoanm.github.io',
     href: 'https://hieudoanm.github.io',
-    icon: PiGlobe
-  }
+    icon: PiGlobe,
+  },
+  {
+    label: 'X / Twitter',
+    handle: '@hieudoanm',
+    href: 'https://x.com/hieudoanm',
+    icon: PiXLogo,
+  },
 ];
 
 const LinkCard: FC<{ link: Link }> = ({ link }) => {
@@ -58,8 +59,7 @@ const LinkCard: FC<{ link: Link }> = ({ link }) => {
       href={link.href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group border-base-300/60 bg-base-200/40 hover:border-primary/50 hover:bg-base-300/60 flex items-center gap-4 rounded-full border px-6 py-4 transition-colors"
-    >
+      className="group border-base-300/60 bg-base-200/40 hover:border-primary/50 hover:bg-base-300/60 flex items-center gap-4 rounded-full border px-6 py-4 transition-colors">
       <Icon className="text-primary h-5 w-5 shrink-0" />
       <span className="min-w-0 flex-1">
         <span className="block text-sm font-semibold">{link.label}</span>
@@ -88,8 +88,8 @@ const HomePage: FC = () => (
       <h1 className="text-2xl font-bold">Hieu Doan</h1>
       <p className="text-base-content/60 -mt-2 text-sm">@hieudoanm</p>
       <p className="text-base-content/70 text-center text-sm">
-        I build software to solve my problems, satisfy my curiosity, and,
-        most importantly, for fun.
+        I build software to solve my problems, satisfy my curiosity, and, most
+        importantly, for fun.
       </p>
     </div>
 
@@ -99,11 +99,14 @@ const HomePage: FC = () => (
       ))}
     </nav>
 
+    <section className="mt-8 w-full" aria-label="Keep screen awake">
+      <Awake />
+    </section>
+
     <footer className="text-base-content/40 mt-10 text-xs">
       <a
         href={`${BASE}/`}
-        className="hover:text-base-content/70 transition-colors"
-      >
+        className="hover:text-base-content/70 transition-colors">
         hieudoanm.github.io/hieudoanm
       </a>
     </footer>
